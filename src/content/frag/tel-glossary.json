@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Narrowband",
+  "definition": "The classic telephone band, optimized for roughly 300 to 3,400 Hz.",
+  "section": "phone",
+  "source_url": "https://www.gsma.com/newsroom/wp-content/uploads/IR.36-v3.0.pdf"
+ },
+ {
+  "term": "Wideband (HD Voice)",
+  "definition": "Calling that carries roughly 50 to 7,000 Hz, so consonants and music above 3,400 Hz get through.",
+  "section": "phone",
+  "source_url": "https://www.gsma.com/newsroom/wp-content/uploads/IR.36-v3.0.pdf"
+ },
+ {
+  "term": "G.711",
+  "definition": "The ITU's plain pulse code modulation codec for voice: 8-bit samples on an 8 kHz clock, 64 kbit/s.",
+  "section": "phone",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc3551"
+ },
+ {
+  "term": "Mu-law and A-law",
+  "definition": "The two companding variants of G.711 (two ways of fitting loud and quiet sounds into 8 bits), carried in VoIP as PCMU and PCMA.",
+  "section": "phone",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc3551"
+ },
+ {
+  "term": "G.729",
+  "definition": "An 8 kbit/s ITU speech codec using CS-ACELP; Cisco says it gives only marginal fidelity for music.",
+  "section": "phone",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/srnd/5x/50moh.html"
+ },
+ {
+  "term": "CS-ACELP",
+  "definition": "Conjugate-structure algebraic-code-excited linear prediction, the speech-modeling method inside G.729.",
+  "section": "phone",
+  "source_url": "https://www.itu.int/rec/T-REC-G.729"
+ },
+ {
+  "term": "G.722",
+  "definition": "An ITU wideband codec, 7 kHz audio within 64 kbit/s, sampled at 16 kHz.",
+  "section": "phone",
+  "source_url": "https://www.itu.int/rec/T-REC-G.722"
+ },
+ {
+  "term": "AMR-WB",
+  "definition": "The wideband mobile speech codec specified in 3GPP Release 5: 6.6 to 23.85 kbps, sampled at 16 kHz.",
+  "section": "phone",
+  "source_url": "https://www.gsma.com/newsroom/wp-content/uploads/IR.36-v3.0.pdf"
+ },
+ {
+  "term": "Opus (codec)",
+  "definition": "An IETF codec from 2012 that runs from 6 kbit/s speech to 510 kbit/s stereo music; unrelated to Opus No. 1.",
+  "section": "phone",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc6716"
+ },
+ {
+  "term": "Tandem coding",
+  "definition": "Audio decoded and re-encoded by several codecs in a row on its way to the caller, losing quality at each step.",
+  "section": "phone",
+  "source_url": "https://www.soundandvision.com/content/your-call-important-us-representative-will-be-you-shortly"
+ },
+ {
+  "term": "Unicast hold music",
+  "definition": "Each held caller gets a separate audio stream from the music-on-hold server.",
+  "section": "phone",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/srnd/5x/50moh.html"
+ },
+ {
+  "term": "Multicast hold music",
+  "definition": "One stream per audio source and codec is shared by many held callers, saving bandwidth on networks that support it.",
+  "section": "phone",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/srnd/5x/50moh.html"
+ },
+ {
+  "term": "SampleAudioSource",
+  "definition": "The name of the default audio source, ID 1, in Cisco's call-manager music-on-hold setup.",
+  "section": "phone",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/srnd/5x/50moh.html"
+ },
+ {
+  "term": "Tone on hold",
+  "definition": "A repeating tone a held caller hears instead of music, for example when a phone can't receive multicast music on hold.",
+  "section": "phone",
+  "source_url": "https://cisco.com/en/US/docs/voice_ip_comm/cucme/admin/configuration/guide/cmemoh.html"
+ },
+ {
+  "term": "Comfort noise",
+  "definition": "Low-level background noise generated at the receiving end when a voice activity detector stops sending audio.",
+  "section": "phone",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc3389"
+ },
+ {
+  "term": "dBFS",
+  "definition": "Decibels relative to full digital scale; one phone maker normalized its hold files to -6 dBFS and offered a -12 dBFS set.",
+  "section": "phone",
+  "source_url": "https://kb.vertical.com/help/default-music-on-hold-files-are-reported-as-too-loud"
+ },
+ {
+  "term": "waitUrl",
+  "definition": "In Twilio, the address of the audio or script played to callers waiting in a queue.",
+  "section": "phone",
+  "source_url": "https://www.twilio.com/docs/voice/twiml/enqueue.md"
+ },
+ {
+  "term": "Holdwave",
+  "definition": "An internet label for music in the style of hold music; Boing Boing called Opus No. 1 its \"quintessential example.\"",
+  "section": "opus",
+  "source_url": "https://boingboing.net/2020/07/30/listen-to-one-hour-of-very-fam.html"
+ }
+]

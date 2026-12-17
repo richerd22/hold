@@ -1,0 +1,55 @@
+# The Hold: how hold music works - the patent, Muzak, Opus No. 1, phone lines, waiting and who gets paid
+
+> An independent, cited field guide to on-hold music and waiting: the 1960s patent, Muzak and business music, how hold music squeezes through a phone line, Opus No. 1 and the tracks everyone knows, what research says about waiting, queue messages, licensing and royalties, and what comes next.
+
+Independent cited field guide, 21,142 words, 198 sources, updated December 2026. Independent. Not affiliated with any company, label, rights body or brand. General information, not legal advice. General information, not legal advice.
+
+## Sections
+- [What hold music is for](https://hold.cold.fyi/basics/): Hold music exists to tell a caller the line is still open and someone is still coming. Silence makes people think they have been cut off, so businesses fill the gap with a tone, music, recorded messages or a mix of the last two, usually picked by whoever set up the phone system or by a company hired to supply it.
+- [The patent and the first hold systems](https://hold.cold.fyi/history/): Callers were put on hold long before anyone played them music, first by switchboard operators and then by the hold buttons on office key telephones. Alfred Levy filed the patent that put a program source on a held line on March 26, 1962, and it was granted on April 12, 1966; from there hold audio moved from radios and tape loops to recorded sales messages, CDs, flash memory and streams.
+- [Muzak and elevator music](https://hold.cold.fyi/muzak/): Muzak began as an Army general's scheme to send music down electrical wires, took its name in 1934 from "music" plus Kodak, and spent the next half century selling carefully arranged instrumentals to factories, offices and shops. Its programmers sequenced that music in timed blocks they called Stimulus Progression, the public called the result elevator music, and from the 1980s the company moved to original artist recordings. The brand was folded into Mood Media in 2013, and the business it built still runs in hundreds of thousands of rooms.
+- [Business music: shops, lobbies and hotels](https://hold.cold.fyi/stores/): Shops, restaurants and hotels play music because decades of field studies show that tempo, style and fit can change how fast people move, how long they stay and what they pick off the shelf, even when they insist the music made no difference. The effects are real but smaller and less tidy than the sales pitches, and some retailers have turned the music off after customer feedback. Brian Eno answered the whole industry in 1978 with music meant to be ignored or listened to, at the listener's choice.
+- [How hold music reaches your ear](https://hold.cold.fyi/phone/): A classic phone call carries roughly 300 to 3,400 Hz, a slice of sound cut to fit the human voice, and the codecs that squeeze calls onto networks were built to model speech, not saxophone solos. On the way to you, hold music passes through a phone system's music-on-hold server, often several codecs in a row, and noise suppression that can mistake a string section for hiss. What survives is mostly midrange, steady and simple, which is why so much hold music sounds the way it does.
+- [Opus No. 1 and the hold tracks everyone knows](https://hold.cold.fyi/opus/): The synth tune millions of people know from Cisco phones is "Opus No. 1," recorded on a four-track in 1989 by a 16-year-old Tim Carleton with his friend Darrick Deel, who later took it to Cisco as default hold music. Most famous hold tracks got there the same unglamorous way: a library cue bought for a flat fee, a classical piece that costs nothing to license, or a song picked by whoever ran the phone system. More than one of the people behind them found out from somebody stuck on hold.
+- [The psychology of waiting](https://hold.cold.fyi/waiting/): Music on hold can make a wait feel shorter, but feeling shorter is not the same as staying on the line. What keeps callers there is a sense of progress: in the best-known field test, telling people where they stood in the queue cut hang-ups roughly in half compared with music alone. Most of the vocabulary comes from a 1985 essay on waiting lines that Don Norman called "the classic treatment."
+- [Your call is important to us](https://hold.cold.fyi/queue/): The recorded voice in the queue is as old as the automatic call distributor, and Bell Labs engineers were patenting systems that told callers their expected wait by 1986. Research since then says what the message says matters more than how politely it says it: queue position and honest wait estimates tend to keep people on the line, and repeated apologies do not. Spain's 2025 customer service law puts a number on it: 95 percent of calls answered, on average, in under three minutes.
+- [Who gets paid for hold music](https://hold.cold.fyi/rights/): Playing recorded music to a caller on hold counts as a public performance in the US, the UK, Canada, Australia and a run of European countries, so the business doing the holding usually needs a license from the bodies that represent songwriters, and often a second one for the recording itself.  Fees mostly follow the number of phone lines and run from nothing to a few hundred dollars, pounds or euros a year for a small office; the money reaches writers through surveys, radio data and, for some fees, streaming data.  What follows is general information, not legal advice. Rules and prices change, and the rights bodies' own pages are the final word.
+- [Hold music in culture and what comes next](https://hold.cold.fyi/culture/): A handful of hold tracks have escaped the phone line: Cisco's "Opus No. 1" ended up on This American Life and in a Super Bowl ad, Service Canada's pandemic hold song made national radio, and TikTok turned the wait itself into a genre of video.    What comes next is already shipping: phones that wait on hold for you, AI that places the call and sits through the queue, and callback systems that callers don't fully trust yet.
+
+## Tools and data
+- Hold music you know by heart: the tracks and who made them: https://hold.cold.fyi/tracks/ (data https://hold.cold.fyi/tracks.json)
+- What research says about hold music and waiting: https://hold.cold.fyi/studies/ (data https://hold.cold.fyi/studies.json)
+- Music on hold licensing by country: https://hold.cold.fyi/licensing/ (data https://hold.cold.fyi/licensing.json)
+- Hold music moments that made the news: https://hold.cold.fyi/moments/ (data https://hold.cold.fyi/moments.json)
+- https://hold.cold.fyi/sections.json, https://hold.cold.fyi/sources.json, https://hold.cold.fyi/timeline.json
+- Everything on one page: https://hold.cold.fyi/all/
+
+## Sister guides
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

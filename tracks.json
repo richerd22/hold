@@ -1,0 +1,130 @@
+[
+ {
+  "name": "Opus No. 1",
+  "by": "Tim Carleton and Darrick Deel",
+  "year": 1989,
+  "where": "Cisco IP phones",
+  "known_for": "Cisco's default hold music",
+  "source_url": "https://www.nbcbayarea.com/news/local/ciscos-suddenly-hot-hold-music/1984756/?amp=1"
+ },
+ {
+  "name": "I'm On Hold",
+  "by": "Alex Cornell",
+  "year": 2012,
+  "where": "UberConference (Dialpad)",
+  "known_for": "Written in one night and recorded as a phone voice note",
+  "source_url": "https://www.npr.org/2019/09/05/757544079/the-many-requirements-of-hold-music-a-genre-for-no-one"
+ },
+ {
+  "name": "My Time to Fly",
+  "by": "Harriet Goldberg",
+  "year": 2011,
+  "where": "Amazon Connect; Capital One, Delta, JetBlue, Costco and others",
+  "known_for": "A jazz instrumental licensed to Amazon in 2017 for a flat fee",
+  "source_url": "https://artdaily.com/news/159385/The-jazzy-tune-you-heard-on-hold--This-part-time-musician-made-it-"
+ },
+ {
+  "name": "Memento",
+  "by": "Robert Michaels",
+  "year": 1998,
+  "where": "Service Canada",
+  "known_for": "Played to millions of pandemic benefit callers from May 14, 2020",
+  "source_url": "https://vice.com/en/article/dy8dga/the-story-behind-the-most-2020-song-the-service-canada-cerb-hold-music"
+ },
+ {
+  "name": "One to One",
+  "by": "Credited to RFM (Fresh Optimism collection)",
+  "year": null,
+  "where": "IRS (United States)",
+  "known_for": "Licensed in 2009 from Jupitermedia; a 30-second loop",
+  "source_url": "https://www.columbian.com/news/2019/jan/05/if-the-hold-music-doesnt-bug-you-press-1/"
+ },
+ {
+  "name": "The Nutcracker (excerpts)",
+  "by": "Pyotr Ilyich Tchaikovsky",
+  "year": null,
+  "where": "IRS (United States), until 2009",
+  "known_for": "Used for about 20 years, dropped after complaints",
+  "source_url": "https://www.columbian.com/news/2019/jan/05/if-the-hold-music-doesnt-bug-you-press-1/"
+ },
+ {
+  "name": "Spring, from The Four Seasons",
+  "by": "Antonio Vivaldi",
+  "year": null,
+  "where": "Department for Work and Pensions (UK), 2006 to 2020",
+  "known_for": "A 30-second loop dropped after complaints it caused anxiety",
+  "source_url": "https://classicfm.com/composers/vivaldi/dwp-drops-anxiety-inducing-spring-four-seasons"
+ },
+ {
+  "name": "HMRC hold music",
+  "by": "HMRC Telephony Standards Team",
+  "year": 2007,
+  "where": "HM Revenue & Customs (UK)",
+  "known_for": "A jazzy loop built from samples; transcribed by a caller in 2018",
+  "source_url": "https://www.newstatesman.com/thestaggers/2024/05/hmrcs-hold-music-has-become-our-unofficial-national-anthem"
+ },
+ {
+  "name": "Romantic Jazz",
+  "by": "Jack Waldenmaier (The Music Bakery)",
+  "year": null,
+  "where": "Oregon Employment Department",
+  "known_for": "A roughly one-minute soprano saxophone loop sold royalty-free",
+  "source_url": "https://wweek.com/news/dr-know/2022/01/22/whats-up-with-the-hold-music-at-the-unemployment-office"
+ },
+ {
+  "name": "Seaspray (album)",
+  "by": "Not credited (supplied by Music On Hold Australia)",
+  "year": null,
+  "where": "Australian Taxation Office",
+  "known_for": "Five tracks set up about 20 years ago and still playing",
+  "source_url": "https://inkl.com/news/everyone-knows-the-centrelink-song-how-we-learned-to-love-and-remix-hold-music"
+ },
+ {
+  "name": "Waltz No. 3 in A minor",
+  "by": "Frédéric Chopin",
+  "year": null,
+  "where": "Centrelink (Australia), until 2018",
+  "known_for": "Part of the classical selection Opus No. 1 replaced",
+  "source_url": "https://inkl.com/news/everyone-knows-the-centrelink-song-how-we-learned-to-love-and-remix-hold-music"
+ },
+ {
+  "name": "Inspiring Innovation",
+  "by": "Beatsuite library",
+  "year": null,
+  "where": "Licensed through the Beatsuite hold-music library",
+  "known_for": "The library's bestselling hold track",
+  "source_url": "https://www.npr.org/2019/09/05/757544079/the-many-requirements-of-hold-music-a-genre-for-no-one"
+ },
+ {
+  "name": "Texas Workforce Commission Hold Music project (album)",
+  "by": "Justin Sherburn, with cellist Sara Nelson",
+  "year": 2021,
+  "where": "Album with a phone line for previewing tracks",
+  "known_for": "Inspired by Sherburn's own wait on hold for Texas unemployment benefits",
+  "source_url": "https://www.npr.org/2021/04/08/985452862/lovely-songs-from-the-big-hold-inspired-by-bureaucracy"
+ },
+ {
+  "name": "Twilio default queue playlist",
+  "by": "Various (Creative Commons classical)",
+  "year": null,
+  "where": "Twilio call queues",
+  "known_for": "What plays when a developer sets no hold audio",
+  "source_url": "https://www.twilio.com/docs/voice/twiml/enqueue.md"
+ },
+ {
+  "name": "Microsoft Teams default hold music",
+  "by": "Microsoft",
+  "year": null,
+  "where": "Microsoft Teams",
+  "known_for": "Royalty-free default music supplied with Teams",
+  "source_url": "https://learn.microsoft.com/microsoftteams/music-on-hold"
+ },
+ {
+  "name": "Cisco CME packaged hold file",
+  "by": "Cisco",
+  "year": null,
+  "where": "Cisco Unified Communications Manager Express routers",
+  "known_for": "A royalty-free file shipped with the software",
+  "source_url": "https://cisco.com/en/US/docs/voice_ip_comm/cucme/admin/configuration/guide/cmemoh.html"
+ }
+]

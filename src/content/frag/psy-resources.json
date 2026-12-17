@@ -1,0 +1,32 @@
+[
+ {
+  "title": "The Psychology of Waiting Lines - David Maister",
+  "url": "https://davidmaister.com/articles/1/52/index.html",
+  "why": "The 1985 essay with the eight propositions, free to read."
+ },
+ {
+  "title": "Numbers or Apologies? - Munichor and Rafaeli",
+  "url": "https://serveng.technion.ac.il/files/Lectures/Munichor-Rafaeli-JAP-TeleWaiting.pdf",
+  "why": "A field test of music against apologies against queue position, on real calls."
+ },
+ {
+  "title": "Statistical Analysis of a Telephone Call Center - Brown et al.",
+  "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Brown-etal-CCdata.pdf",
+  "why": "A full year of real call data on patience and hang-ups."
+ },
+ {
+  "title": "We Will Be Right with You - Kellogg Insight",
+  "url": "https://insight.kellogg.northwestern.edu/article/we_will_be_right_with_you",
+  "why": "A plain-English take on when vague delay messages can be honest."
+ },
+ {
+  "title": "Canada Revenue Agency Contact Centres - Auditor General of Canada",
+  "url": "https://www.canada.ca/en/auditor-general/our-work/audit-reports/canada-revenue-agency-contact-centres.html",
+  "why": "How a public wait-time standard compares with results."
+ },
+ {
+  "title": "Taxpayers let down by poor HMRC customer service - National Audit Office",
+  "url": "https://www.nao.org.uk/press-releases/taxpayers-let-down-by-poor-hmrc-customer-service/",
+  "why": "UK hold-time figures, including 798 years on hold."
+ }
+]

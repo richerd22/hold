@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1976-05-28",
+  "label": "Bell Labs files ACD patent",
+  "detail": "US 4,048,452 describes queuing calls first in, first out; its background already mentions periodic wait announcements.",
+  "source_url": "https://patents.google.com/patent/US4048452A/en",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1985",
+  "label": "Maister's waiting-lines essay",
+  "detail": "David Maister publishes \"The Psychology of Waiting Lines\" with eight propositions.",
+  "source_url": "https://davidmaister.com/articles/1/52/index.html",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1986-10-16",
+  "label": "Wait-time announcement patent filed",
+  "detail": "AT&T Bell Laboratories files US 4,788,715, announcing expected waits to callers in a queue; granted November 29, 1988.",
+  "source_url": "https://patents.google.com/patent/US4788715",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1987-12",
+  "label": "Larson on queue justice",
+  "detail": "Richard Larson's Operations Research paper argues fairness and delay information shape how people feel about queues.",
+  "source_url": "https://ideas.repec.org/a/inm/oropre/v35y1987i6p895-905.html",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1991-10-23",
+  "label": "Callback patent filed",
+  "detail": "AT&T Bell Laboratories files US 5,311,574 for automatic customer callback; granted May 10, 1994.",
+  "source_url": "https://patents.google.com/patent/US5311574",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1993",
+  "label": "Hotline music study",
+  "detail": "Ramos finds lost calls on a statewide abuse hotline were highest with relaxation music and lowest with jazz.",
+  "source_url": "https://academic.oup.com/jmt/article-abstract/30/2/119/899380",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1995",
+  "label": "Virtual queuing",
+  "detail": "Virtual Hold Technology says it developed its callback approach this year, patented the idea and coined the term virtual queuing.",
+  "source_url": "https://www.businesswire.com/news/home/20200226005615/en",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1996-04-09",
+  "label": "Expected wait-time patent granted",
+  "detail": "US 5,506,898 estimates a caller's wait from the average rate calls advance through queue positions.",
+  "source_url": "https://patents.google.com/patent/US5506898",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2007",
+  "label": "Numbers or apologies?",
+  "detail": "Munichor and Rafaeli find telling callers their place in the queue cuts hang-ups far below music or apologies.",
+  "source_url": "https://serveng.technion.ac.il/files/Lectures/Munichor-Rafaeli-JAP-TeleWaiting.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-05-15",
+  "label": "798 years on hold",
+  "detail": "The UK National Audit Office reports callers spent 798 years on hold to HMRC in 2022-23.",
+  "source_url": "https://www.nao.org.uk/press-releases/taxpayers-let-down-by-poor-hmrc-customer-service/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-10-21",
+  "label": "Canada audits CRA phone lines",
+  "detail": "The Auditor General reports 18 percent of callers reached an agent within 15 minutes in 2024-25.",
+  "source_url": "https://www.canada.ca/en/auditor-general/our-work/audit-reports/canada-revenue-agency-contact-centres.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-12-28",
+  "label": "Spain's three-minute rule",
+  "detail": "Ley 10/2025, published December 27, enters into force, requiring 95 percent of calls answered, on average, in under three minutes.",
+  "source_url": "https://boe.es/boe/dias/2025/12/27/pdfs/BOE-A-2025-26698.pdf",
+  "era": "2000-now"
+ }
+]

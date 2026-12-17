@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Abandoned call",
+  "definition": "A call in which the caller hangs up while waiting in the queue, before reaching an agent.",
+  "section": "queue",
+  "source_url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Brown-etal-CCdata.pdf"
+ },
+ {
+  "term": "Automatic call distributor (ACD)",
+  "definition": "A switching system that holds incoming calls in a queue and passes each to the next available agent, first in, first out in the 1976 Bell Labs design.",
+  "section": "queue",
+  "source_url": "https://patents.google.com/patent/US4048452A/en"
+ },
+ {
+  "term": "Patience",
+  "definition": "In call-center research, how long a caller is willing to wait before hanging up.",
+  "section": "waiting",
+  "source_url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Brown-etal-CCdata.pdf"
+ },
+ {
+  "term": "Waiting time filler",
+  "definition": "Whatever a caller hears while on hold, such as music, apologies or queue information.",
+  "section": "waiting",
+  "source_url": "https://serveng.technion.ac.il/files/Lectures/Munichor-Rafaeli-JAP-TeleWaiting.pdf"
+ },
+ {
+  "term": "Queue location information",
+  "definition": "A message telling a caller their position in the line, such as how many callers are ahead.",
+  "section": "waiting",
+  "source_url": "https://serveng.technion.ac.il/files/Lectures/Munichor-Rafaeli-JAP-TeleWaiting.pdf"
+ },
+ {
+  "term": "Expected wait time",
+  "definition": "An estimate of how long a caller will wait, often calculated from how fast calls advance through queue positions.",
+  "section": "queue",
+  "source_url": "https://patents.google.com/patent/US5506898"
+ },
+ {
+  "term": "Delay announcement",
+  "definition": "A recorded message that tells waiting callers something about the likely delay.",
+  "section": "queue",
+  "source_url": "https://ideas.repec.org/a/inm/ormnsc/v63y2017i1p1-20.html"
+ },
+ {
+  "term": "Cheap talk",
+  "definition": "An economics term for messages that cost little to send, bind no one and cannot be checked; applied to vague delay announcements.",
+  "section": "queue",
+  "source_url": "https://insight.kellogg.northwestern.edu/article/we_will_be_right_with_you"
+ },
+ {
+  "term": "Callback",
+  "definition": "A system that takes the caller's number when the wait is long, disconnects and rings back when an agent is free.",
+  "section": "queue",
+  "source_url": "https://patents.google.com/patent/US5311574"
+ },
+ {
+  "term": "Virtual queuing",
+  "definition": "A term for holding a caller's place in line without keeping them on the phone; one callback company says it coined it.",
+  "section": "queue",
+  "source_url": "https://www.businesswire.com/news/home/20200226005615/en"
+ },
+ {
+  "term": "Virtual waiting room",
+  "definition": "Services Australia's system for booking callers into a queue; over 9,400,000 customers were booked into one in October 2023.",
+  "section": "queue",
+  "source_url": "https://anao.gov.au/work/performance-audit/management-of-services-australias-smart-centres-telephony-services"
+ },
+ {
+  "term": "Congestion messaging",
+  "definition": "Services Australia's messaging to callers when its phone lines are congested; over 9 million customers received it in October 2023.",
+  "section": "queue",
+  "source_url": "https://anao.gov.au/work/performance-audit/management-of-services-australias-smart-centres-telephony-services"
+ },
+ {
+  "term": "Level of service",
+  "definition": "The IRS's primary phone measure, counting calls to its Accounts Management lines that are routed to an assistor and receive help.",
+  "section": "queue",
+  "source_url": "https://www.tigta.gov/sites/default/files/reports/2025-09/2025400048fr.pdf"
+ },
+ {
+  "term": "Level of access",
+  "definition": "An inspector-general measure dividing all calls that got help, including automated help, by all dialed attempts during open hours.",
+  "section": "queue",
+  "source_url": "https://www.tigta.gov/sites/default/files/reports/2025-09/2025400048fr.pdf"
+ },
+ {
+  "term": "Estimation error",
+  "definition": "The gap between how long a caller thinks they waited and how long they actually waited.",
+  "section": "waiting",
+  "source_url": "https://scholars.georgiasouthern.edu/en/publications/closing-the-gap-between-perceived-and-actual-waiting-times-in-a-c/"
+ },
+ {
+  "term": "Prospective and retrospective time estimates",
+  "definition": "Judgments of duration made when people know in advance they will be asked (prospective) or only afterward (retrospective).",
+  "section": "waiting",
+  "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11373168/"
+ },
+ {
+  "term": "Social injustice (in queues)",
+  "definition": "Richard Larson's term for the anger people feel when first-come, first-served order is broken.",
+  "section": "waiting",
+  "source_url": "https://ideas.repec.org/a/inm/oropre/v35y1987i6p895-905.html"
+ },
+ {
+  "term": "Basic rate",
+  "definition": "Under UK consumer law and Article 21 of the EU Consumer Rights Directive, the most a trader's helpline for an existing contract may cost a caller.",
+  "section": "queue",
+  "source_url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/41/made"
+ }
+]

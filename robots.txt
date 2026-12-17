@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hold.cold.fyi/sitemap.xml

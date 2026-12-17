@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Who invented hold music?",
+  "a": "Alfred Levy, a factory owner, filed the patent for a \"Telephone hold program system\" on March 26, 1962. It was granted as US Patent 3,246,082 on April 12, 1966.",
+  "section": "history"
+ },
+ {
+  "q": "Is the story about a loose wire picking up a radio station true?",
+  "a": "Smithsonian calls it industry folklore. The story says an exposed wire in Levy's factory touched a metal girder and let a radio station next door bleed into his phone system.",
+  "section": "history"
+ },
+ {
+  "q": "Why do businesses play music on hold?",
+  "a": "Mainly to show the caller the line is still open, because silence makes people think they have been cut off and hang up. Many businesses also use the time for recorded messages.",
+  "section": "basics"
+ },
+ {
+  "q": "What did people hear on hold before music?",
+  "a": "Usually silence, sometimes broken by a beep about every 30 seconds. Some modern systems still play a repeating tone when no music is set up.",
+  "section": "basics"
+ },
+ {
+  "q": "When was the hold button invented?",
+  "a": "Office key sets began to include dedicated hold buttons in the 1930s; Smithsonian names the 1931 Western Electric Models E4 and 205. That is about three decades before hold music was patented.",
+  "section": "history"
+ },
+ {
+  "q": "Who picks the music I hear on hold?",
+  "a": "Often contact-center technicians or the phone system's default file rather than a marketing team. Many businesses hire a hold-audio company, which can also pay the music licenses.",
+  "section": "basics"
+ },
+ {
+  "q": "How much time do people spend on hold?",
+  "a": "A survey commissioned by the texting app TalkTo estimated about 43 days over a lifetime. In the UK, callers to the Department for Work and Pensions spent more than 753 years waiting in 2023/24.",
+  "section": "basics"
+ },
+ {
+  "q": "When did on-hold messages start?",
+  "a": "Custom on-hold messages were being sold by 1980, when Rick Hodges founded Audio Marketing Systems; its first product used an eight-track tape player.",
+  "section": "history"
+ }
+]

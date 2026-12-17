@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Smithsonian Magazine: A Brief History of Hold Music",
+  "url": "https://www.smithsonianmag.com/innovation/a-brief-history-of-hold-music-from-early-patents-to-the-soundtrack-of-customer-service-purgatory-180989185/",
+  "why": "A detailed account of how Opus No. 1 was made, alongside the patent history."
+ },
+ {
+  "title": "This American Life 516: Stuck in the Middle",
+  "url": "https://www.thisamericanlife.org/516/transcript",
+  "why": "The 2014 detective story that put a name and a composer to the Cisco tune."
+ },
+ {
+  "title": "Cisco SRND: Music on Hold",
+  "url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/srnd/5x/50moh.html",
+  "why": "How an enterprise hold-music server actually streams, converts and scales."
+ },
+ {
+  "title": "GSMA IR.36: Adaptive Multirate Wide Band",
+  "url": "https://www.gsma.com/newsroom/wp-content/uploads/IR.36-v3.0.pdf",
+  "why": "A plain statement of narrowband versus wideband telephone audio."
+ },
+ {
+  "title": "NPR: The Many Requirements Of Hold Music",
+  "url": "https://www.npr.org/2019/09/05/757544079/the-many-requirements-of-hold-music-a-genre-for-no-one",
+  "why": "Composers and music libraries on writing for the phone line."
+ },
+ {
+  "title": "The Washington Post: If the hold music doesn't bug you, press 1",
+  "url": "https://www.columbian.com/news/2019/jan/05/if-the-hold-music-doesnt-bug-you-press-1/",
+  "why": "The story behind the IRS hold music and who chooses these tracks."
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "term": "Music on hold (MOH)",
+  "definition": "Audio played to a caller whose call has been placed on hold, supplied by the phone system from files, a live source or a stream.",
+  "section": "basics",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/admin/4_2_1/ccmfeat/fsmoh.html"
+ },
+ {
+  "term": "Silent hold",
+  "definition": "A held call with nothing played to the caller, the usual practice before hold music.",
+  "section": "basics",
+  "source_url": "https://www.kuer.org/2014-09-14/your-call-is-important-which-is-why-you-hear-music"
+ },
+ {
+  "term": "Comfort tone",
+  "definition": "A faint tone added to a quiet line so the caller knows the connection is still live.",
+  "section": "basics",
+  "source_url": "https://www.npr.org/2019/09/05/757544079/the-many-requirements-of-hold-music-a-genre-for-no-one"
+ },
+ {
+  "term": "Tone on hold",
+  "definition": "A periodic repeating tone played to a held caller when no music source is configured or available.",
+  "section": "basics",
+  "source_url": "https://cisco.com/en/US/docs/voice_ip_comm/cucme/admin/configuration/guide/cmemoh.html"
+ },
+ {
+  "term": "Message on hold",
+  "definition": "Recorded announcements about a business played to held callers, often over a music bed; sold as a custom service since about 1980.",
+  "section": "history",
+  "source_url": "https://labusinessjournal.com/?p=26427"
+ },
+ {
+  "term": "Telephone hold program system",
+  "definition": "The title of Alfred Levy's US Patent 3,246,082, filed March 26, 1962, and granted April 12, 1966, which switched a program source onto a held line.",
+  "section": "history",
+  "source_url": "https://patents.google.com/patent/US3246082A/en"
+ },
+ {
+  "term": "Hold key",
+  "definition": "The button on a multi-line telephone that keeps a call connected while the handset is used for something else.",
+  "section": "history",
+  "source_url": "https://patents.google.com/patent/US2536829"
+ },
+ {
+  "term": "Key system",
+  "definition": "A small-office phone system with line and hold keys on each set, so a call can be answered, held or picked up from more than one phone.",
+  "section": "history",
+  "source_url": "https://patents.google.com/patent/US3909553A"
+ },
+ {
+  "term": "Hold resistor",
+  "definition": "The resistor a holding circuit bridges across a held line to imitate the handset, so the central office keeps the call connected.",
+  "section": "history",
+  "source_url": "https://patents.google.com/patent/US3246082A/en"
+ },
+ {
+  "term": "Line card",
+  "definition": "The circuit card in a key system that handles one outside line; music-on-hold versions couple an audio source onto the held line.",
+  "section": "history",
+  "source_url": "https://patents.google.com/patent/US3909553A"
+ },
+ {
+  "term": "Fixed audio source",
+  "definition": "A live hold-music feed, such as a radio, looping tape or CD player, connected through a sound card or port rather than stored as files.",
+  "section": "history",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/admin/4_2_1/ccmfeat/fsmoh.html"
+ },
+ {
+  "term": "Unicast and multicast hold",
+  "definition": "Two ways an IP phone system sends hold audio: a separate stream for each caller, or one shared stream for many callers.",
+  "section": "history",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/admin/4_2_1/ccmfeat/fsmoh.html"
+ },
+ {
+  "term": "G.711",
+  "definition": "The standard telephone codec; Cisco's small-office systems take hold files in 8-bit, 8 kHz A-law or mu-law format.",
+  "section": "basics",
+  "source_url": "https://cisco.com/en/US/docs/voice_ip_comm/cucme/admin/configuration/guide/cmemoh.html"
+ },
+ {
+  "term": "Network hold",
+  "definition": "Hold that happens during a transfer, conference or call park, as opposed to a user pressing the hold button.",
+  "section": "basics",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/admin/4_2_1/ccmfeat/fsmoh.html"
+ },
+ {
+  "term": "Abandoned call",
+  "definition": "A call in which the caller hangs up while waiting in a queue or on hold before reaching anyone.",
+  "section": "basics",
+  "source_url": "https://www.scotsman.com/business/consumer/dwp-contact-number-department-for-work-and-pensions-phone-4722017"
+ },
+ {
+  "term": "Théâtrophone",
+  "definition": "An 1881 system by Clément Ader that let listeners hear live performances over telephone lines.",
+  "section": "history",
+  "source_url": "https://www.historytoday.com/archive/months-past/first-live-streaming"
+ },
+ {
+  "term": "Warteschleife",
+  "definition": "German for a phone queue or hold loop; since June 1, 2013, queues on German special service numbers must be free or fixed-price.",
+  "section": "basics",
+  "source_url": "https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2013/130528SpecialServiceNumberCallQueues.html"
+ }
+]

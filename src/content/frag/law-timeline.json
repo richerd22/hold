@@ -1,0 +1,79 @@
+[
+ {
+  "date": "1931",
+  "label": "SESAC founded",
+  "detail": "Founded as the Society of European Stage Authors and Composers, one of four US bodies that now license hold music.",
+  "source_url": "https://sesac.com/frequently-asked-questions/",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1989",
+  "label": "\"Opus No. 1\" recorded",
+  "detail": "Tim Carleton fleshes out the track on a Yamaha DX7 and records it on a four-track Tascam Portastudio.",
+  "source_url": "https://www.smithsonianmag.com/innovation/a-brief-history-of-hold-music-from-early-patents-to-the-soundtrack-of-customer-service-purgatory-180989185/",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1993",
+  "label": "Message On Hold box",
+  "detail": "Bogen Communications builds a Message On Hold unit, now in the National Museum of American History.",
+  "source_url": "https://www.si.edu/object/nmah_1211702",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2012",
+  "label": "\"I'm On Hold\" written",
+  "detail": "Alex Cornell writes UberConference's hold song in one night and records it as a phone voice note.",
+  "source_url": "https://www.npr.org/2019/09/05/757544079/the-many-requirements-of-hold-music-a-genre-for-no-one",
+  "era": "2000-now"
+ },
+ {
+  "date": "2014-01-27",
+  "label": "Cisco hold music goes viral",
+  "detail": "NBC reports on YouTube fans of \"Opus No. 1.\"",
+  "source_url": "https://www.nbcphiladelphia.com/news/national-international/ciscos-suddenly-hot-hold-music/2007818/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-02-03",
+  "label": "DWP drops Vivaldi",
+  "detail": "The loop is replaced with a 20-minute mix of eight calming tracks after complaints of anxiety.",
+  "source_url": "https://classicfm.com/composers/vivaldi/dwp-drops-anxiety-inducing-spring-four-seasons",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-09-30",
+  "label": "Google launches Hold for Me",
+  "detail": "Google Assistant waits on hold for Pixel users in the US.",
+  "source_url": "https://blog.google/products/pixel/hold-for-me/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-01-01",
+  "label": "GEMA Tarif W-Tel in force",
+  "detail": "Germany prices hold music at 182.40 euros a year per block of 30 trunk lines.",
+  "source_url": "https://www.gema.de/documents/d/guest/tarif_w_tel_version2",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-06-09",
+  "label": "Apple announces Hold Assist",
+  "detail": "iOS 26 alerts users when a live agent picks up.",
+  "source_url": "https://www.apple.com/ph/newsroom/2025/06/apple-elevates-the-iphone-experience-with-ios-26/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-01-01",
+  "label": "Ireland's hold tariff starts",
+  "detail": "IMRO's Hold Music Tariff applies to systems with more than 10 lines, for new licenses and renewals.",
+  "source_url": "https://imro.ie/wp-content/uploads/2026/01/HM-Tariff-2026-DML-1.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-09-24",
+  "label": "Gemini waits on hold",
+  "detail": "Google tests Call for Me, which can call a business, navigate menus and wait on hold.",
+  "source_url": "https://techcrunch.com/2026/09/24/google-tests-letting-gemini-make-phone-calls-initially-for-us-pixel-owners/",
+  "era": "2000-now"
+ }
+]

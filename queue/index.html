@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your call is important to us | The Hold</title><meta name="description" content="The recorded voice in the queue is as old as the automatic call distributor, and Bell Labs engineers were patenting systems that told callers their expected wait by 1986. Research since then says what the message says matters more than how politely it says it: queue position and honest wait estimate"><link rel="canonical" href="https://hold.cold.fyi/queue/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#efe6d2"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="Your call is important to us | The Hold"><meta property="og:description" content="The recorded voice in the queue is as old as the automatic call distributor, and Bell Labs engineers were patenting systems that told callers their expected wait by 1986. Research since then says what the message says matters more than how politely it says it: queue position and honest wait estimate"><meta property="og:url" content="https://hold.cold.fyi/queue/">
+<meta property="og:image" content="https://hold.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('hold-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Your call is important to us", "description": "The recorded voice in the queue is as old as the automatic call distributor, and Bell Labs engineers were patenting systems that told callers their expected wait by 1986. Research since then says what the message says matters more than how politely it says it: queue position and honest wait estimate", "url": "https://hold.cold.fyi/queue/", "inLanguage": "en", "datePublished": "2026-12-16", "dateModified": "2026-12-17", "image": "https://hold.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Hold: how hold music works", "url": "https://hold.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Hold", "item": "https://hold.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "Your call is important to us", "item": "https://hold.cold.fyi/queue/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do repeated 'please hold' messages help?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. Researchers studying a year of bank call-center data suggested a message repeated about every 60 seconds briefly increased hang-ups."}}, {"@type": "Question", "name": "Is there a law on how long you can be kept on hold?", "acceptedAnswer": {"@type": "Answer", "text": "Spain's Ley 10/2025 requires 95 percent of calls to be answered, on average, in under three minutes in covered sectors and larger companies. UK and EU consumer law limit what a helpline for an existing contract can charge, the basic rate, not how long it takes."}}, {"@type": "Question", "name": "What is a callback or virtual queue?", "acceptedAnswer": {"@type": "Answer", "text": "A system that takes your number when the wait is long and rings you back when an agent is free, so you hold your place without holding the phone. AT&T Bell Laboratories filed a patent for one in 1991."}}, {"@type": "Question", "name": "Why do official hold-time figures disagree?", "acceptedAnswer": {"@type": "Answer", "text": "Agencies count different things. The IRS level of service counts Accounts Management calls routed to an assistor, while the inspector general's level of access counts every dialed attempt during open hours."}}]}</script><style>@font-face{font-family:'DM Serif Display';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dm-serif-display-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'VT323';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/vt323-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Hold: a beige office desk phone, a green LCD, an amber hold lamp and lounge-record serif type. The hub's instrument is a phone on hold with a phone-line filter. */
+:root{
+  color-scheme:light;
+  --bg:#efe6d2; --paper:#f8f2e4; --paper2:#e2d6bb; --ink:#2a2418; --muted:#6a5e48; --line:rgba(42,36,24,.17); --beam:#b86a00; --beam-ink:#ffffff; --red:#b86a00; --blue:#4c6a3c; --link:#94530a; --hl:#ffe3b0; --glow:rgba(0,0,0,0); --case:#2a2418; --case2:#3a3222; --etch:#d6c9a8;
+  --f-display:"DM Serif Display","Didot","Bodoni 72",Georgia,serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#16130e; --paper:#1f1b14; --paper2:#2a251b; --ink:#f1e8d6; --muted:#ad9f84; --line:rgba(241,232,214,.13); --beam:#ffb020; --beam-ink:#1a1204; --red:#ffb020; --blue:#b8d48a; --link:#ffc35c; --hl:#3d2c10; --glow:rgba(0,0,0,0); --case:#0d0b08; --case2:#1a160f; --etch:#c9bb9a}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#16130e; --paper:#1f1b14; --paper2:#2a251b; --ink:#f1e8d6; --muted:#ad9f84; --line:rgba(241,232,214,.13); --beam:#ffb020; --beam-ink:#1a1204; --red:#ffb020; --blue:#b8d48a; --link:#ffc35c; --hl:#3d2c10; --glow:rgba(0,0,0,0); --case:#0d0b08; --case2:#1a160f; --etch:#c9bb9a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(3.6rem,12vw,8.2rem)/.88 var(--f-display);letter-spacing:-.01em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.ph{max-width:32rem;width:100%;margin:0 auto;display:grid;gap:.9rem;background:linear-gradient(#e6dbc2,#d6c9a8);border-radius:18px 18px 10px 10px;padding:1.2rem;box-shadow:inset 0 2px 0 rgba(255,255,255,.5),inset 0 -5px 0 rgba(0,0,0,.12),0 22px 44px rgba(0,0,0,.25)}
+.ph-lcd{display:grid;gap:.15rem;background:#b8d48a;color:#1d2a12;border-radius:4px;padding:.7rem .9rem;font:400 clamp(1.3rem,4.4vw,1.7rem)/1 "VT323",ui-monospace,monospace;letter-spacing:.04em;box-shadow:inset 0 2px 6px rgba(0,0,0,.25);min-height:4.6rem}
+.ph-lcd span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#phc{display:block;width:100%;height:auto;aspect-ratio:560/150;max-width:100%;background:#2a2418;border-radius:4px}
+.ph-keys{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.ph-k{font:600 .78rem/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;padding:.9rem .5rem;min-height:3rem;border:0;border-radius:6px;background:#f8f2e4;color:#2a2418;box-shadow:0 4px 0 #a8996f;cursor:pointer;position:relative}
+.ph-k:active{transform:translateY(3px);box-shadow:0 1px 0 #a8996f}
+.ph-k[aria-pressed="true"]{background:#2a2418;color:#f8f2e4;box-shadow:0 4px 0 #0d0b08}
+.ph-hold::after{content:"";position:absolute;top:.5rem;right:.6rem;width:.55rem;height:.55rem;border-radius:50%;background:#6a5e48}
+.ph-hold[aria-pressed="true"]::after{background:#ffb020;box-shadow:0 0 10px 2px rgba(255,176,32,.8);animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.ph-hold[aria-pressed="true"]::after{animation:none}}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.2em/.85 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.6rem/1.05 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1.2rem/1.15 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.5rem,3.8vw,2.5rem)/1.1 var(--f-display);text-transform:none;letter-spacing:-.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.3rem/1.15 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.title span{text-shadow:none}
+.hero{background-image:repeating-linear-gradient(90deg,var(--beam) 0 14px,transparent 14px 22px);background-repeat:no-repeat;background-size:100% 2px;background-position:0 100%;padding-bottom:3.4rem}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Hold</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Contents</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">What hold music is for</span><span class="td">7 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">The patent and the first hold systems</span><span class="td">7 min</span></a></li><li><a href="/muzak/"><span class="tn">03</span><span class="tt">Muzak and elevator music</span><span class="td">10 min</span></a></li><li><a href="/stores/"><span class="tn">04</span><span class="tt">Business music: shops, lobbies and hotels</span><span class="td">7 min</span></a></li><li><a href="/phone/"><span class="tn">05</span><span class="tt">How hold music reaches your ear</span><span class="td">9 min</span></a></li><li><a href="/opus/"><span class="tn">06</span><span class="tt">Opus No. 1 and the hold tracks everyone knows</span><span class="td">9 min</span></a></li><li><a href="/waiting/"><span class="tn">07</span><span class="tt">The psychology of waiting</span><span class="td">13 min</span></a></li><li><a href="/queue/" aria-current=page class=on><span class="tn">08</span><span class="tt">Your call is important to us</span><span class="td">9 min</span></a></li><li><a href="/rights/"><span class="tn">09</span><span class="tt">Who gets paid for hold music</span><span class="td">12 min</span></a></li><li><a href="/culture/"><span class="tn">10</span><span class="tt">Hold music in culture and what comes next</span><span class="td">8 min</span></a></li><li><a href="/tracks/"><span class="tn">DB</span><span class="tt">Hold tracks</span><span class="td"></span></a></li><li><a href="/studies/"><span class="tn">DB</span><span class="tt">Studies</span><span class="td"></span></a></li><li><a href="/licensing/"><span class="tn">DB</span><span class="tt">Licensing</span><span class="td"></span></a></li><li><a href="/moments/"><span class="tn">DB</span><span class="tt">Moments</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">08</span> · about 9 min · updated December 2026</p>
+<h1>Your call is important to us</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#where-did-please-hold-announcements-come-from">Where did "please hold" announcements come from?</a></li><li><a href="#who-invented-the-estimated-wait-time-announcement">Who invented the estimated wait time announcement?</a></li><li><a href="#why-does-your-call-is-important-to-us-annoy-people">Why does "your call is important to us" annoy people?</a></li><li><a href="#do-estimated-wait-times-and-queue-position-messages-actually-help">Do estimated wait times and queue position messages actually help?</a></li><li><a href="#is-a-vague-message-like-we-will-be-right-with-you-ever-honest">Is a vague message like "we will be right with you" ever honest?</a></li><li><a href="#when-did-callbacks-and-virtual-queuing-start">When did callbacks and virtual queuing start?</a></li><li><a href="#is-there-a-law-limiting-how-long-you-can-be-kept-on-hold">Is there a law limiting how long you can be kept on hold?</a></li><li><a href="#how-long-do-government-phone-lines-keep-people-waiting">How long do government phone lines keep people waiting?</a></li><li><a href="#why-do-official-hold-time-figures-disagree">Why do official hold-time figures disagree?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> The recorded voice in the queue is as old as the automatic call distributor, and Bell Labs engineers were patenting systems that told callers their expected wait by 1986.<sup class="fn"><a href="#src-134" data-n="134">134</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-135" data-n="135">135</a></sup> Research since then says what the message says matters more than how politely it says it: queue position and honest wait estimates tend to keep people on the line, and repeated apologies do not.<sup class="fn"><a href="#src-108" data-n="108">108</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-136" data-n="136">136</a></sup> Spain's 2025 customer service law puts a number on it: 95 percent of calls answered, on average, in under three minutes.<sup class="fn"><a href="#src-137" data-n="137">137</a></sup></p>
+<h3 id="where-did-please-hold-announcements-come-from">Where did "please hold" announcements come from?<a class="anchor" href="#where-did-please-hold-announcements-come-from" aria-label="Link to this">#</a></h3>
+<p>They grew up with the automatic call distributor (ACD), the switch that lines incoming calls up and hands each one to the next free agent. When Bell Telephone Laboratories engineers Hans Oehring and Philip Joseph Rossomando filed their "Automatic call distribution system" patent on May 28, 1976, the recorded wait message was already part of the earlier systems it described: "a periodic announcement may be made to the caller requesting that the caller wait for service."<sup class="fn"><a href="#src-134" data-n="134">134</a></sup> Their design served queued calls first in, first out, and sent any call that waited past a threshold to an answering console on another directory number.<sup class="fn"><a href="#src-134" data-n="134">134</a></sup> It was granted on September 13, 1977.<sup class="fn"><a href="#src-134" data-n="134">134</a></sup></p>
+<p>The commercial call center was already taking shape. Andrew Waite's 2001 handbook <em>A Practical Guide to Call Center Technology</em> dates the first computer-controlled ACD to 1972, introduced by Collins Radio, later Rockwell, at Continental Airlines.<sup class="fn"><a href="#src-138" data-n="138">138</a></sup></p>
+<h3 id="who-invented-the-estimated-wait-time-announcement">Who invented the estimated wait time announcement?<a class="anchor" href="#who-invented-the-estimated-wait-time-announcement" aria-label="Link to this">#</a></h3>
+<p>An early patent for it is US 4,788,715, "Announcing waiting times in queuing systems," filed by Dooyong Lee for AT&amp;T Bell Laboratories on October 16, 1986, and granted on November 29, 1988.<sup class="fn"><a href="#src-135" data-n="135">135</a></sup> Callers in the queue "are informed of the expected waiting time prior to connection to an attendant," as a single figure or a range, along with the number of operators on duty and the number of callers ahead.<sup class="fn"><a href="#src-135" data-n="135">135</a></sup> The announcements are "periodically updated to reassure customers that they are, in fact, progressing in the queue," and callers could leave a telephone number instead of waiting.<sup class="fn"><a href="#src-135" data-n="135">135</a></sup></p>
+<p>A second AT&amp;T team refined the arithmetic. US 5,506,898, "Expected wait-time indication arrangement," filed July 12, 1994, and granted April 9, 1996, estimated a caller's wait from "the average rate of advance of calls through positions of the particular queue," multiplied by the caller's position.<sup class="fn"><a href="#src-139" data-n="139">139</a></sup> Google Patents lists Avaya among its current assignees.<sup class="fn"><a href="#src-139" data-n="139">139</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Patent</th>
+<th>Title</th>
+<th>Filed</th>
+<th>Granted</th>
+<th>Original assignee</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>US 4,048,452</td>
+<td>Automatic call distribution system</td>
+<td>May 28, 1976</td>
+<td>September 13, 1977</td>
+<td>Bell Telephone Laboratories</td>
+</tr>
+<tr>
+<td>US 4,788,715</td>
+<td>Announcing waiting times in queuing systems</td>
+<td>October 16, 1986</td>
+<td>November 29, 1988</td>
+<td>AT&amp;T Bell Laboratories</td>
+</tr>
+<tr>
+<td>US 5,311,574</td>
+<td>Automatic customer call back for automatic call distribution systems</td>
+<td>October 23, 1991</td>
+<td>May 10, 1994</td>
+<td>AT&amp;T Bell Laboratories</td>
+</tr>
+<tr>
+<td>US 5,506,898</td>
+<td>Expected wait-time indication arrangement</td>
+<td>July 12, 1994</td>
+<td>April 9, 1996</td>
+<td>AT&amp;T</td>
+</tr>
+</tbody>
+</table>
+<p>Sources: Google Patents.<sup class="fn"><a href="#src-134" data-n="134">134</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-135" data-n="135">135</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-140" data-n="140">140</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-139" data-n="139">139</a></sup></p>
+<h3 id="why-does-your-call-is-important-to-us-annoy-people">Why does "your call is important to us" annoy people?<a class="anchor" href="#why-does-your-call-is-important-to-us-annoy-people" aria-label="Link to this">#</a></h3>
+<p>Because it carries no information, and callers can tell. In Nira Munichor and Anat Rafaeli's 2007 field study, callers who heard apologies during a 108-second hold hung up 66.7 percent of the time, about the same as the 69.4 percent who heard music; those told their position in the queue hung up 35.9 percent of the time.<sup class="fn"><a href="#src-108" data-n="108">108</a></sup></p>
+<p>Repetition can do active harm. In a year of data from an Israeli bank's call center, hang-ups spiked at about 60 seconds, and the researchers suggested the "please wait" message, replayed about every 60 seconds, was prompting people to give up.<sup class="fn"><a href="#src-128" data-n="128">128</a></sup> David Maister had called it in 1985: "Unexplained Waits Are Longer than Explained Waits."<sup class="fn"><a href="#src-109" data-n="109">109</a></sup></p>
+<p>The phrase became shorthand for the whole experience. The journalist Emily Yellin titled her book on the customer service industry <em>Your Call Is (Not That) Important To Us</em>.<sup class="fn"><a href="#src-141" data-n="141">141</a></sup> She estimated Americans make about 43 billion customer service calls a year, about 143 per person, and put the cost of a call at about $7.50 with a US-based agent against about 32 cents for an automated system.<sup class="fn"><a href="#src-141" data-n="141">141</a></sup> NPR's 2009 write-up of the book promised the usual soundtrack: "bad saxophone music."<sup class="fn"><a href="#src-142" data-n="142">142</a></sup> The phrase's afterlife is in <a href="/culture/">the culture chapter</a>.</p>
+<h3 id="do-estimated-wait-times-and-queue-position-messages-actually-help">Do estimated wait times and queue position messages actually help?<a class="anchor" href="#do-estimated-wait-times-and-queue-position-messages-actually-help" aria-label="Link to this">#</a></h3>
+<p>Mostly, with a few traps. The Munichor and Rafaeli results are the cleanest: queue position roughly halved hang-ups against music in the field, and in the simulated version it cut them to 15.4 percent against 53.3 percent for music.<sup class="fn"><a href="#src-108" data-n="108">108</a></sup> They put it down to a sense of progress rather than a shorter-feeling wait.<sup class="fn"><a href="#src-108" data-n="108">108</a></sup></p>
+<p>The kind of information should match the wait. A 1996 <em>Journal of Marketing</em> experiment found that for short waits neither kind of message mattered, for intermediate waits the expected duration helped more, and for long waits queue information helped more.<sup class="fn"><a href="#src-126" data-n="126">126</a></sup></p>
+<p>Giving people the number has a cost. A field experiment on a commercial phone service found that announcing the expected wait reduced how much callers overestimated it, but also made the wait they perceived weigh more heavily on their opinion of the service.<sup class="fn"><a href="#src-127" data-n="127">127</a></sup> A study at one call center found information about the wait narrowed the gap between perceived and actual hold time, a gap that went with lower satisfaction.<sup class="fn"><a href="#src-130" data-n="130">130</a></sup></p>
+<p>The announcement also changes behavior. Qiuping Yu, Gad Allon and Achal Bassamboo found in 2017 that announcements shift both what callers believe about the queue and how costly waiting feels to them, that the per-minute cost of waiting fell as the announced wait rose, and that announcements may not need fine-grained numbers to work.<sup class="fn"><a href="#src-143" data-n="143">143</a></sup> In a 2021 field experiment at two call centers of an Israeli bank, they found accurate announcements can move the reference point callers judge their wait against, and their simulations suggested announcements improve call center performance.<sup class="fn"><a href="#src-129" data-n="129">129</a></sup></p>
+<h3 id="is-a-vague-message-like-we-will-be-right-with-you-ever-honest">Is a vague message like "we will be right with you" ever honest?<a class="anchor" href="#is-a-vague-message-like-we-will-be-right-with-you-ever-honest" aria-label="Link to this">#</a></h3>
+<p>It can be, if it is consistent. Gad Allon, Achal Bassamboo and Itai Gurvich modeled delay announcements as "cheap talk": cheap for the firm, not binding, and impossible for the caller to check.<sup class="fn"><a href="#src-136" data-n="136">136</a></sup> In their 2011 <em>Operations Research</em> paper, the useful equilibrium was often just two messages. Below a congestion threshold the firm says the line is quiet; above it, the firm says it is busy and nudges callers to try later.<sup class="fn"><a href="#src-136" data-n="136">136</a></sup> The two-signal pattern matches delay notifications many firms already use, and their advice was short: "Firms should use consistent language and tell the truth."<sup class="fn"><a href="#src-136" data-n="136">136</a></sup></p>
+<p>Richard Larson made the business case earlier. His 1987 paper in <em>Operations Research</em> argued that the queue environment and the information given about likely delays shape customers' attitudes and can affect a firm's market share.<sup class="fn"><a href="#src-132" data-n="132">132</a></sup></p>
+<h3 id="when-did-callbacks-and-virtual-queuing-start">When did callbacks and virtual queuing start?<a class="anchor" href="#when-did-callbacks-and-virtual-queuing-start" aria-label="Link to this">#</a></h3>
+<p>The idea was in the patent record by the early 1990s. A callback takes the caller's number and rings them back instead of keeping them on the line. AT&amp;T Bell Laboratories' US 5,311,574, filed by Konstantin Livanos on October 23, 1991, and granted May 10, 1994, records the caller's number when the estimated wait is over a threshold, disconnects, and calls back when an agent is free, retrying once if nobody answers.<sup class="fn"><a href="#src-140" data-n="140">140</a></sup> The 1986 wait-time patent had already mentioned letting callers leave a number.<sup class="fn"><a href="#src-135" data-n="135">135</a></sup></p>
+<p>Virtual Hold Technology of Akron, Ohio, says it developed its "Hang up and we'll call you back when it's your turn" approach in 1995, patented the idea and coined the term "virtual queuing" - holding a caller's place in line without keeping them on the phone.<sup class="fn"><a href="#src-144" data-n="144">144</a></sup> It renamed itself VHT in 2018.<sup class="fn"><a href="#src-145" data-n="145">145</a></sup></p>
+<p>Callbacks are now routine in public services. The US National Taxpayer Advocate reported the IRS offered a callback option 2.6 million times in the 2025 filing season.<sup class="fn"><a href="#src-146" data-n="146">146</a></sup> Services Australia books callers into "virtual waiting rooms": in October 2023 alone, over 9,400,000 customers were booked in, and the longest wait was almost three hours.<sup class="fn"><a href="#src-147" data-n="147">147</a></sup></p>
+<h3 id="is-there-a-law-limiting-how-long-you-can-be-kept-on-hold">Is there a law limiting how long you can be kept on hold?<a class="anchor" href="#is-there-a-law-limiting-how-long-you-can-be-kept-on-hold" aria-label="Link to this">#</a></h3>
+<p>In Spain, yes. Ley 10/2025 of December 26, 2025, published in the <em>Boletín Oficial del Estado</em> on December 27 and in force the next day, requires that 95 percent of calls received be answered, on average, in under three minutes.<sup class="fn"><a href="#src-137" data-n="137">137</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-148" data-n="148">148</a></sup> It covers basic services of general interest - water, gas, electricity, transport, financial services, electronic communications and postal services - plus other companies above set size thresholds, gives companies 12 months from entry into force to adapt, and requires that a person, not only a machine, attend the customer on request.<sup class="fn"><a href="#src-137" data-n="137">137</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-148" data-n="148">148</a></sup> When the lower house approved it on November 13, 2025, the government also highlighted complaint deadlines cut to 15 days from 30.<sup class="fn"><a href="#src-149" data-n="149">149</a></sup></p>
+<p>The UK regulates the price of the wait, not its length. Under the Consumer Contracts Regulations 2013, a consumer calling a trader's helpline about a contract already made "must not be bound to pay more than the basic rate."<sup class="fn"><a href="#src-150" data-n="150">150</a></sup> The rule mirrors Article 21 of the EU's 2011 Consumer Rights Directive, under which a consumer calling a trader about a contract "is not bound to pay more than the basic rate."<sup class="fn"><a href="#src-151" data-n="151">151</a></sup> It matters because, in a Dutch experiment where the line cost about a guilder a minute, the charge made the perceived wait count against the service even more.<sup class="fn"><a href="#src-127" data-n="127">127</a></sup></p>
+<h3 id="how-long-do-government-phone-lines-keep-people-waiting">How long do government phone lines keep people waiting?<a class="anchor" href="#how-long-do-government-phone-lines-keep-people-waiting" aria-label="Link to this">#</a></h3>
+<p>Long enough that auditors keep publishing the numbers, and the standards and results rarely line up. The IRS row uses its own "level of service": roughly, the share of calls to its Accounts Management lines that are routed to an assistor and get help.</p>
+<table>
+<thead>
+<tr>
+<th>Agency</th>
+<th>Period</th>
+<th>Standard</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Canada Revenue Agency</td>
+<td>2024-25</td>
+<td>65% of calls answered within 15 minutes</td>
+<td>18% of callers reached an agent within 15 minutes; average wait about 31 minutes</td>
+</tr>
+<tr>
+<td>HM Revenue and Customs (UK)</td>
+<td>2023-24, first 11 months</td>
+<td>Not given; HMRC did not expect to meet its 2024-25 telephone target</td>
+<td>Average wait nearly 23 minutes, up from five minutes in 2018-19</td>
+</tr>
+<tr>
+<td>Services Australia</td>
+<td>2022-23</td>
+<td>70% of customers served within 15 minutes</td>
+<td>Partially achieved; 55.2 million calls handled</td>
+</tr>
+<tr>
+<td>IRS (US)</td>
+<td>2025 filing season</td>
+<td>85% level of service</td>
+<td>83% level of service by IRS measure as of May 3, 2025; 39% level of access by the inspector general's measure</td>
+</tr>
+</tbody>
+</table>
+<p>Sources: Office of the Auditor General of Canada, National Audit Office, Australian National Audit Office, Treasury Inspector General for Tax Administration.<sup class="fn"><a href="#src-152" data-n="152">152</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-153" data-n="153">153</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-147" data-n="147">147</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-154" data-n="154">154</a></sup></p>
+<p>The UK figure that <a href="/moments/">made headlines</a> was cumulative: callers spent 798 years on hold to HMRC in 2022-23, more than double the 2019-20 total.<sup class="fn"><a href="#src-153" data-n="153">153</a></sup> In Canada, the CRA received more than 32 million calls in 2024-25 and just over 10 million reached an agent; in June 2025 only 5 percent of callers met the 15-minute standard.<sup class="fn"><a href="#src-152" data-n="152">152</a></sup> The auditor also noted the CRA did not give callers real-time updates on their place in the queue.<sup class="fn"><a href="#src-152" data-n="152">152</a></sup></p>
+<h3 id="why-do-official-hold-time-figures-disagree">Why do official hold-time figures disagree?<a class="anchor" href="#why-do-official-hold-time-figures-disagree" aria-label="Link to this">#</a></h3>
+<p>Because each agency picks what to count. The CRA's standard used to be 80 percent of calls answered within two minutes; from 2019-20 it was loosened to 65 percent within 15 minutes.<sup class="fn"><a href="#src-152" data-n="152">152</a></sup> The IRS "level of service" counts only calls to its Accounts Management lines that are routed to an assistor, while the inspector general's "level of access" divides every call that eventually got help, including automated help, by every dialed attempt during open hours.<sup class="fn"><a href="#src-154" data-n="154">154</a></sup> By the second measure, 2025 fell to 39 percent from 47 percent the year before.<sup class="fn"><a href="#src-154" data-n="154">154</a></sup> For the 2025 filing season, the inspector general's September 29, 2025, report gave an 83 percent level of service as of May 3, while the National Taxpayer Advocate's June 2025 report to Congress gave 87 percent and a three-minute average wait on the Accounts Management lines.<sup class="fn"><a href="#src-154" data-n="154">154</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-146" data-n="146">146</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-155" data-n="155">155</a></sup></p>
+<p>Services Australia's own October 2023 counts go past the queue: over 9 million customers received congestion messaging, and over 4 million calls were ended by the caller.<sup class="fn"><a href="#src-147" data-n="147">147</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>Do repeated &#x27;please hold&#x27; messages help?</dt><dd>Not necessarily. Researchers studying a year of bank call-center data suggested a message repeated about every 60 seconds briefly increased hang-ups.</dd><dt>Is there a law on how long you can be kept on hold?</dt><dd>Spain&#x27;s Ley 10/2025 requires 95 percent of calls to be answered, on average, in under three minutes in covered sectors and larger companies. UK and EU consumer law limit what a helpline for an existing contract can charge, the basic rate, not how long it takes.</dd><dt>What is a callback or virtual queue?</dt><dd>A system that takes your number when the wait is long and rings you back when an agent is free, so you hold your place without holding the phone. AT&amp;T Bell Laboratories filed a patent for one in 1991.</dd><dt>Why do official hold-time figures disagree?</dt><dd>Agencies count different things. The IRS level of service counts Accounts Management calls routed to an assistor, while the inspector general&#x27;s level of access counts every dialed attempt during open hours.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=hold.cold.fyi%20-%20queue">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/waiting/"><span>Previous</span>The psychology of waiting</a><a class="nx" href="/rights/"><span>Next</span>Who gets paid for hold music</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-108" value="108"><a href="https://serveng.technion.ac.il/files/Lectures/Munichor-Rafaeli-JAP-TeleWaiting.pdf" rel="noopener" target="_blank">Journal of Applied Psychology (Technion copy): Numbers or Apologies? Customer Reactions to Telephone Waiting Time Fillers</a></li><li id="src-109" value="109"><a href="https://davidmaister.com/articles/1/52/index.html" rel="noopener" target="_blank">David Maister: The Psychology of Waiting Lines</a></li><li id="src-126" value="126"><a href="https://scilit.com/publications/d552f0f3605bee753ee0c488593c0a13" rel="noopener" target="_blank">Scilit: What to Tell Consumers in Waits of Different Lengths: An Integrative Model of Service Evaluation</a></li><li id="src-127" value="127"><a href="https://repub.eur.nl/pub/56009" rel="noopener" target="_blank">Erasmus University Repository: Consumer perception and evaluation of waiting time: A field experiment</a></li><li id="src-128" value="128"><a href="https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Brown-etal-CCdata.pdf" rel="noopener" target="_blank">Wharton (University of Pennsylvania): Statistical Analysis of a Telephone Call Center: A Queueing-Science Perspective</a></li><li id="src-129" value="129"><a href="https://pubsonline.informs.org/doi/fpi/10.1287/mnsc.2020.3870" rel="noopener" target="_blank">INFORMS, Management Science: The Reference Effect of Delay Announcements: A Field Experiment</a></li><li id="src-130" value="130"><a href="https://scholars.georgiasouthern.edu/en/publications/closing-the-gap-between-perceived-and-actual-waiting-times-in-a-c/" rel="noopener" target="_blank">Georgia Southern University: Closing the gap between perceived and actual waiting times in a call center: results from a field study</a></li><li id="src-132" value="132"><a href="https://ideas.repec.org/a/inm/oropre/v35y1987i6p895-905.html" rel="noopener" target="_blank">IDEAS/RePEc (Operations Research): OR Forum - Perspectives on Queues: Social Justice and the Psychology of Queueing</a></li><li id="src-134" value="134"><a href="https://patents.google.com/patent/US4048452A/en" rel="noopener" target="_blank">Google Patents: US4048452A - Automatic call distribution system</a></li><li id="src-135" value="135"><a href="https://patents.google.com/patent/US4788715" rel="noopener" target="_blank">Google Patents: US4788715A - Announcing waiting times in queuing systems</a></li><li id="src-136" value="136"><a href="https://insight.kellogg.northwestern.edu/article/we_will_be_right_with_you" rel="noopener" target="_blank">Kellogg Insight: We Will Be Right with You - Managing customers with vague promises</a></li><li id="src-137" value="137"><a href="https://boe.es/boe/dias/2025/12/27/pdfs/BOE-A-2025-26698.pdf" rel="noopener" target="_blank">Boletín Oficial del Estado: Ley 10/2025, de 26 de diciembre, por la que se regulan los servicios de atención a la clientela</a></li><li id="src-138" value="138"><a href="https://www.globalspec.com/reference/45903/203279/chapter-1-the-traditional-call-center" rel="noopener" target="_blank">GlobalSpec (excerpt of Andrew Waite, A Practical Guide to Call Center Technology, 2001): Chapter 1 - The Traditional Call Center</a></li><li id="src-139" value="139"><a href="https://patents.google.com/patent/US5506898" rel="noopener" target="_blank">Google Patents: US5506898A - Expected wait-time indication arrangement</a></li><li id="src-140" value="140"><a href="https://patents.google.com/patent/US5311574" rel="noopener" target="_blank">Google Patents: US5311574A - Automatic customer call back for automatic call distribution systems</a></li><li id="src-141" value="141"><a href="https://www.npr.org/102560350" rel="noopener" target="_blank">NPR: Facts And Tips from &#x27;Your Call Is (Not That) Important To Us&#x27;</a></li><li id="src-142" value="142"><a href="https://www.npr.org/2009/03/31/102565932/your-call-is-not-that-important-to-us" rel="noopener" target="_blank">NPR: Your Call Is (Not That) Important To Us</a></li><li id="src-143" value="143"><a href="https://ideas.repec.org/a/inm/ormnsc/v63y2017i1p1-20.html" rel="noopener" target="_blank">IDEAS/RePEc (Management Science): How Do Delay Announcements Shape Customer Behavior? An Empirical Study</a></li><li id="src-144" value="144"><a href="https://www.businesswire.com/news/home/20200226005615/en" rel="noopener" target="_blank">Business Wire: VHT Introduces Mindful, New Offering Targets Mobile-First Consumer Experience</a></li><li id="src-145" value="145"><a href="https://www.globenewswire.com/news-release/2018/04/10/1467850/0/en/Virtual-Hold-Technology-is-now-VHT-New-Name-Designed-to-Reflect-a-Broader-Focus-on-Seamless-Customer-Engagement-Across-Omni-Channel-Environments.html" rel="noopener" target="_blank">GlobeNewswire: Virtual Hold Technology is now VHT; New Name Designed to Reflect a Broader Focus on Seamless Customer Engagement Across Omni-Channel Environments</a></li><li id="src-146" value="146"><a href="https://www.taxpayeradvocate.irs.gov/reports/2026-objectives-report-to-congress/" rel="noopener" target="_blank">National Taxpayer Advocate: 2026 Objectives Report to Congress</a></li><li id="src-147" value="147"><a href="https://anao.gov.au/work/performance-audit/management-of-services-australias-smart-centres-telephony-services" rel="noopener" target="_blank">Australian National Audit Office: Management of Services Australia&#x27;s Smart Centres&#x27; Telephony Services</a></li><li id="src-148" value="148"><a href="https://www.comunidad.madrid/consumo/entra-vigor-nueva-ley-atencion-cliente" rel="noopener" target="_blank">Comunidad de Madrid: Entra en vigor la nueva Ley de Atención al Cliente</a></li><li id="src-149" value="149"><a href="https://www.lamoncloa.gob.es/lang/en/gobierno/news/paginas/2025/20251113-customer-services-law.aspx" rel="noopener" target="_blank">La Moncloa: Parliament approves the Customer Services Law: goodbye to spam calls and hidden administrative fees</a></li><li id="src-150" value="150"><a href="https://www.legislation.gov.uk/uksi/2013/3134/regulation/41/made" rel="noopener" target="_blank">legislation.gov.uk: The Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, regulation 41 - Help-line charges over basic rate</a></li><li id="src-151" value="151"><a href="https://www.legislation.gov.uk/eudr/2011/83/article/21/adopted" rel="noopener" target="_blank">legislation.gov.uk (EU legislation archive): Directive 2011/83/EU on consumer rights, Article 21 - Communication by telephone</a></li><li id="src-152" value="152"><a href="https://www.canada.ca/en/auditor-general/our-work/audit-reports/canada-revenue-agency-contact-centres.html" rel="noopener" target="_blank">Office of the Auditor General of Canada: Canada Revenue Agency Contact Centres</a></li><li id="src-153" value="153"><a href="https://www.nao.org.uk/press-releases/taxpayers-let-down-by-poor-hmrc-customer-service/" rel="noopener" target="_blank">National Audit Office: Taxpayers let down by poor HMRC customer service</a></li><li id="src-154" value="154"><a href="https://www.tigta.gov/sites/default/files/reports/2025-09/2025400048fr.pdf" rel="noopener" target="_blank">Treasury Inspector General for Tax Administration: Final Results of the 2025 Filing Season</a></li><li id="src-155" value="155"><a href="https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2025/06/IR-2025-71-Press-Release.pdf" rel="noopener" target="_blank">Taxpayer Advocate Service: IR-2025-71 - National Taxpayer Advocate issues mid-year report to Congress (June 25, 2025)</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://mic.cold.fyi/">The Mic</a> <span>- how microphones work</span></li><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://alarm.cold.fyi/">The Alarm</a> <span>- how cities raise the alarm</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any company, label, rights body or brand named here. General information, not legal advice. General information, not legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 198 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=hold.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("hold-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["tr", "#tracks"], ["st", "#studies"], ["li", "#licensing"], ["mo", "#moments"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the desk phone: press Hold for original hold music; the phone-line key squeezes it to 300-3,400 Hz */
+  var ph = $("ph");
+  if (ph) {
+    var hold = $("ph-hold"), line = $("ph-line"), l1 = $("ph-l1"), l2 = $("ph-l2"), cv = $("phc"), g = cv.getContext("2d");
+    var ac = null, out = null, hp = null, lp = null, timers = [], t0 = 0, caller = 7, onLine = true, playing = false, tick = null;
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var W = cv.width, H = cv.height;
+    function fx(f) { return 24 + (Math.log10(f) - Math.log10(20)) / (Math.log10(20000) - Math.log10(20)) * (W - 48); }
+    function band() {
+      g.clearRect(0, 0, W, H); g.fillStyle = "#2a2418"; g.fillRect(0, 0, W, H);
+      var x0 = fx(onLine ? 300 : 20), x1 = fx(onLine ? 3400 : 20000);
+      g.fillStyle = "rgba(184,212,138,.12)"; g.fillRect(x0, 18, x1 - x0, H - 50);
+      var n = 64, ts = (performance.now() - t0) / 1000;
+      for (var k = 0; k < n; k++) {
+        var f = Math.pow(10, Math.log10(40) + k / n * (Math.log10(16000) - Math.log10(40))), x = fx(f);
+        var e = playing ? (.35 + .35 * Math.abs(Math.sin(k * .7 + ts * (still ? 0 : 3.1))) * Math.exp(-Math.abs(Math.log2(f / 600)) / 2.4)) : .04;
+        if (onLine && (f < 300 || f > 3400)) e *= .08;
+        var h = e * (H - 56);
+        g.fillStyle = (f < 300 || f > 3400) && onLine ? "rgba(173,159,132,.5)" : "#b8d48a";
+        g.fillRect(x - 2, H - 34 - h, 4, h);
+      }
+      g.fillStyle = "#ad9f84"; g.font = "15px VT323, monospace"; g.textAlign = "center";
+      [[100, "100 Hz"], [300, "300"], [1000, "1 kHz"], [3400, "3,400"], [10000, "10 kHz"]].forEach(function (m) { g.fillText(m[1], fx(m[0]), H - 12); });
+      if (playing && !still) tick = requestAnimationFrame(band);
+    }
+    function graph() {
+      if (!ac) return;
+      hp.frequency.value = onLine ? 300 : 10; lp.frequency.value = onLine ? 3400 : 20000;
+    }
+    /* an original, public-domain-safe loop: a pentatonic tune over two chords */
+    var MEL = [0, 4, 7, 9, 7, 4, 2, 4, 0, 2, 4, 7, 9, 12, 9, 7], BASS = [0, 0, -5, -5], BPM = 96;
+    function note(freq, t, d, type, vol) {
+      var o = ac.createOscillator(), e = ac.createGain();
+      o.type = type; o.frequency.value = freq;
+      e.gain.setValueAtTime(0, t); e.gain.linearRampToValueAtTime(vol, t + .02); e.gain.exponentialRampToValueAtTime(.0008, t + d);
+      o.connect(e); e.connect(hp); o.start(t); o.stop(t + d + .05);
+    }
+    function loop() {
+      if (!playing) return;
+      var beat = 60 / BPM / 2, t = ac.currentTime + .05, base = 392;
+      MEL.forEach(function (st, k) { note(base * Math.pow(2, st / 12), t + k * beat, beat * 1.8, "triangle", .2); });
+      BASS.forEach(function (st, k) { note(98 * Math.pow(2, st / 12), t + k * beat * 4, beat * 4, "sine", .28); note(196 * Math.pow(2, (st + 4) / 12), t + k * beat * 4, beat * 4, "sine", .06); });
+      timers.push(setTimeout(loop, MEL.length * beat * 1000));
+    }
+    function clock() {
+      if (!playing) return;
+      var s2 = Math.floor((performance.now() - t0) / 1000), m = Math.floor(s2 / 60), r = s2 % 60;
+      l1.textContent = "ON HOLD " + (m < 10 ? "0" : "") + m + ":" + (r < 10 ? "0" : "") + r;
+      if (s2 && s2 % 9 === 0 && caller > 1) caller--;
+      l2.textContent = caller > 1 ? "You are caller " + caller : "Please continue to hold";
+      timers.push(setTimeout(clock, 1000));
+    }
+    hold.addEventListener("click", function () {
+      playing = !playing; hold.setAttribute("aria-pressed", playing ? "true" : "false");
+      timers.forEach(clearTimeout); timers = []; if (tick) cancelAnimationFrame(tick);
+      if (playing) {
+        try {
+          if (!ac) {
+            ac = new (window.AudioContext || window.webkitAudioContext)();
+            hp = ac.createBiquadFilter(); hp.type = "highpass"; hp.Q.value = .9;
+            lp = ac.createBiquadFilter(); lp.type = "lowpass"; lp.Q.value = .9;
+            out = ac.createGain(); out.gain.value = .5;
+            hp.connect(lp); lp.connect(out); out.connect(ac.destination);
+          }
+          if (ac.state === "suspended") ac.resume();
+          graph(); loop();
+        } catch (e) {}
+        t0 = performance.now(); caller = 7; clock(); band();
+      } else {
+        l1.textContent = "LINE 1"; l2.textContent = "Press hold"; band();
+      }
+    });
+    line.addEventListener("click", function () { onLine = !onLine; line.setAttribute("aria-pressed", onLine ? "true" : "false"); graph(); band(); });
+    band();
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

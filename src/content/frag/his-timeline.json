@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1876",
+  "label": "Music over the telephone",
+  "detail": "Alexander Graham Bell and Thomas Watson demonstrate music over telephone lines at the Centennial Exposition in Philadelphia.",
+  "source_url": "https://www.smithsonianmag.com/innovation/a-brief-history-of-hold-music-from-early-patents-to-the-soundtrack-of-customer-service-purgatory-180989185/",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1881-08-11",
+  "label": "Théâtrophone opens",
+  "detail": "Clément Ader's théâtrophone opens to the public at the International Exposition of Electricity in Paris.",
+  "source_url": "https://www.historytoday.com/archive/months-past/first-live-streaming",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1928",
+  "label": "Hold the line",
+  "detail": "The New York Times describes the first New York to Paris call with the words \"Hold the line.\"",
+  "source_url": "https://slate.com/culture/2014/09/history-of-hold-music-how-did-we-end-up-with-handel-tinkling-through-the-telephone.html",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1931",
+  "label": "Hold buttons on key sets",
+  "detail": "Western Electric Models E4 and 205 are early office key sets with dedicated hold buttons.",
+  "source_url": "https://www.smithsonianmag.com/innovation/a-brief-history-of-hold-music-from-early-patents-to-the-soundtrack-of-customer-service-purgatory-180989185/",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1951-01-02",
+  "label": "Stromberg-Carlson hold key patent",
+  "detail": "Fred K. Van Almelo's Stromberg-Carlson hold key patent, filed in 1947, stops the line opening for an instant when the hold key is pressed.",
+  "source_url": "https://patents.google.com/patent/US2536829",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1962-03-26",
+  "label": "Levy files hold music patent",
+  "detail": "Alfred Levy files the application for a \"Telephone hold program system\" that switches music onto a held line.",
+  "source_url": "https://patents.google.com/patent/US3246082A/en",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1966-04-12",
+  "label": "Patent 3,246,082 granted",
+  "detail": "Levy's patent for a \"Telephone hold program system\" is granted.",
+  "source_url": "https://patents.google.com/patent/US3246082A/en",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1975-09-30",
+  "label": "GTE music-on-hold line card",
+  "detail": "A GTE patent adapts a key-system line card to play music from a tape unit or FM radio to held callers.",
+  "source_url": "https://patents.google.com/patent/US3909553A",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1980",
+  "label": "Message on hold for sale",
+  "detail": "Rick Hodges founds Audio Marketing Systems, whose first on-hold message product used an eight-track tape player.",
+  "source_url": "https://labusinessjournal.com/?p=26427",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1986-03-18",
+  "label": "Callers pick their own hold program",
+  "detail": "Levy and Jon D. Paul are granted a patent letting held callers choose a program by keypad or voice.",
+  "source_url": "https://patents.google.com/patent/US4577067",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2013-06-01",
+  "label": "Free queues in Germany",
+  "detail": "Queues on German special service numbers must be free to the caller or charged at a fixed price.",
+  "source_url": "https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2013/130528SpecialServiceNumberCallQueues.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-02",
+  "label": "DWP drops its Vivaldi loop",
+  "detail": "The UK Department for Work and Pensions says it will replace a 30-second loop of Vivaldi's Spring, used since 2006, with a 20-minute mix.",
+  "source_url": "https://classicfm.com/composers/vivaldi/dwp-drops-anxiety-inducing-spring-four-seasons",
+  "era": "2000-now"
+ }
+]

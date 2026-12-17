@@ -1,0 +1,415 @@
+[
+ {
+  "date": "1876",
+  "label": "Music over the telephone",
+  "detail": "Alexander Graham Bell and Thomas Watson demonstrate music over telephone lines at the Centennial Exposition in Philadelphia.",
+  "source_url": "https://www.smithsonianmag.com/innovation/a-brief-history-of-hold-music-from-early-patents-to-the-soundtrack-of-customer-service-purgatory-180989185/",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1881-08-11",
+  "label": "Théâtrophone opens",
+  "detail": "Clément Ader's théâtrophone opens to the public at the International Exposition of Electricity in Paris.",
+  "source_url": "https://www.historytoday.com/archive/months-past/first-live-streaming",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1922",
+  "label": "Wired Radio founded",
+  "detail": "George Owen Squier's wired music company is founded; the company's own history says early 1920s.",
+  "era": "1920-1959",
+  "source_url": "https://daily.redbullmusicacademy.com/2012/09/history-of-muzak"
+ },
+ {
+  "date": "1928",
+  "label": "Hold the line",
+  "detail": "The New York Times describes the first New York to Paris call with the words \"Hold the line.\"",
+  "source_url": "https://slate.com/culture/2014/09/history-of-hold-music-how-did-we-end-up-with-handel-tinkling-through-the-telephone.html",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1931",
+  "label": "Hold buttons on key sets",
+  "detail": "Western Electric Models E4 and 205 are early office key sets with dedicated hold buttons.",
+  "source_url": "https://www.smithsonianmag.com/innovation/a-brief-history-of-hold-music-from-early-patents-to-the-soundtrack-of-customer-service-purgatory-180989185/",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1931",
+  "label": "SESAC founded",
+  "detail": "Founded as the Society of European Stage Authors and Composers, one of four US bodies that now license hold music.",
+  "source_url": "https://sesac.com/frequently-asked-questions/",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1934",
+  "label": "Muzak named",
+  "detail": "The service takes the name Muzak; first Cleveland subscribers pay $1.50 a month for three channels.",
+  "era": "1920-1959",
+  "source_url": "https://time.com/archive/6701075/music-trapped-in-a-musical-elevator"
+ },
+ {
+  "date": "1934-03-24",
+  "label": "Squier dies",
+  "detail": "George Owen Squier dies in Washington; one history gives 1936.",
+  "era": "1920-1959",
+  "source_url": "https://www.nasonline.org/wp-content/uploads/2024/06/squier-george-o.pdf"
+ },
+ {
+  "date": "1937",
+  "label": "Warner Brothers buys Muzak",
+  "detail": "Warner Brothers buys the company; the company's history has William Benton taking full ownership in 1939.",
+  "era": "1920-1959",
+  "source_url": "https://daily.redbullmusicacademy.com/2012/09/history-of-muzak"
+ },
+ {
+  "date": "1942",
+  "label": "Music in 500 factories",
+  "detail": "TIME counts about 500 US factories, arsenals and shipyards using planned music.",
+  "era": "1920-1959",
+  "source_url": "https://time.com/archive/6771432/music-productive-melody"
+ },
+ {
+  "date": "1951-01-02",
+  "label": "Stromberg-Carlson hold key patent",
+  "detail": "Fred K. Van Almelo's Stromberg-Carlson hold key patent, filed in 1947, stops the line opening for an instant when the hold key is pressed.",
+  "source_url": "https://patents.google.com/patent/US2536829",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1953",
+  "label": "White House wired",
+  "detail": "The White House is wired for Muzak under Eisenhower.",
+  "era": "1920-1959",
+  "source_url": "https://www.mentalfloss.com/article/28274/muzak-history-background-story-background-music"
+ },
+ {
+  "date": "1962-03-26",
+  "label": "Levy files hold music patent",
+  "detail": "Alfred Levy files the application for a \"Telephone hold program system\" that switches music onto a held line.",
+  "source_url": "https://patents.google.com/patent/US3246082A/en",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1966-04-12",
+  "label": "Patent 3,246,082 granted",
+  "detail": "Levy's patent for a \"Telephone hold program system\" is granted.",
+  "source_url": "https://patents.google.com/patent/US3246082A/en",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1975-09-30",
+  "label": "GTE music-on-hold line card",
+  "detail": "A GTE patent adapts a key-system line card to play music from a tape unit or FM radio to held callers.",
+  "source_url": "https://patents.google.com/patent/US3909553A",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1976-05-28",
+  "label": "Bell Labs files ACD patent",
+  "detail": "US 4,048,452 describes queuing calls first in, first out; its background already mentions periodic wait announcements.",
+  "source_url": "https://patents.google.com/patent/US4048452A/en",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1978-09",
+  "label": "Music for Airports",
+  "detail": "Brian Eno releases Ambient 1: Music for Airports.",
+  "era": "1960-1999",
+  "source_url": "https://www.udiscovermusic.com/stories/brian-eno-music-for-airports-feature/"
+ },
+ {
+  "date": "1980",
+  "label": "Message on hold for sale",
+  "detail": "Rick Hodges founds Audio Marketing Systems, whose first on-hold message product used an eight-track tape player.",
+  "source_url": "https://labusinessjournal.com/?p=26427",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1982-07",
+  "label": "Milliman tempo study",
+  "detail": "Journal of Marketing publishes Milliman's supermarket tempo study.",
+  "era": "1960-1999",
+  "source_url": "https://colab.ws/articles/10.1177%2F002224298204600313"
+ },
+ {
+  "date": "1984-12-10",
+  "label": "80 million a day",
+  "detail": "TIME reports Muzak's estimate of 80 million daily listeners.",
+  "era": "1960-1999",
+  "source_url": "https://time.com/archive/6701075/music-trapped-in-a-musical-elevator"
+ },
+ {
+  "date": "1985",
+  "label": "Maister's waiting-lines essay",
+  "detail": "David Maister publishes \"The Psychology of Waiting Lines\" with eight propositions.",
+  "source_url": "https://davidmaister.com/articles/1/52/index.html",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1986",
+  "label": "Yesco merger and FM1",
+  "detail": "Muzak merges with Yesco, moves to Seattle and launches Foreground Music One.",
+  "era": "1960-1999",
+  "source_url": "https://us.moodmedia.com/blog/history-of-muzak/"
+ },
+ {
+  "date": "1986-03-18",
+  "label": "Callers pick their own hold program",
+  "detail": "Levy and Jon D. Paul are granted a patent letting held callers choose a program by keypad or voice.",
+  "source_url": "https://patents.google.com/patent/US4577067",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1986-10-16",
+  "label": "Wait-time announcement patent filed",
+  "detail": "AT&T Bell Laboratories files US 4,788,715, announcing expected waits to callers in a queue; granted November 29, 1988.",
+  "source_url": "https://patents.google.com/patent/US4788715",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1987-12",
+  "label": "Larson on queue justice",
+  "detail": "Richard Larson's Operations Research paper argues fairness and delay information shape how people feel about queues.",
+  "source_url": "https://ideas.repec.org/a/inm/oropre/v35y1987i6p895-905.html",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1989",
+  "label": "\"Opus No. 1\" recorded",
+  "detail": "Tim Carleton fleshes out the track on a Yamaha DX7 and records it on a four-track Tascam Portastudio.",
+  "source_url": "https://www.smithsonianmag.com/innovation/a-brief-history-of-hold-music-from-early-patents-to-the-soundtrack-of-customer-service-purgatory-180989185/",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1991-10-23",
+  "label": "Callback patent filed",
+  "detail": "AT&T Bell Laboratories files US 5,311,574 for automatic customer callback; granted May 10, 1994.",
+  "source_url": "https://patents.google.com/patent/US5311574",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1993",
+  "label": "Message On Hold box",
+  "detail": "Bogen Communications builds a Message On Hold unit, now in the National Museum of American History.",
+  "source_url": "https://www.si.edu/object/nmah_1211702",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1993",
+  "label": "Hotline music study",
+  "detail": "Ramos finds lost calls on a statewide abuse hotline were highest with relaxation music and lowest with jazz.",
+  "source_url": "https://academic.oup.com/jmt/article-abstract/30/2/119/899380",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1995",
+  "label": "Virtual queuing",
+  "detail": "Virtual Hold Technology says it developed its callback approach this year, patented the idea and coined the term virtual queuing.",
+  "source_url": "https://www.businesswire.com/news/home/20200226005615/en",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1996-03",
+  "label": "G.729 standardized",
+  "detail": "The ITU's first listed version of the 8 kbit/s CS-ACELP speech codec.",
+  "source_url": "https://www.itu.int/rec/T-REC-G.729",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1996-04-09",
+  "label": "Expected wait-time patent granted",
+  "detail": "US 5,506,898 estimates a caller's wait from the average rate calls advance through queue positions.",
+  "source_url": "https://patents.google.com/patent/US5506898",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1997",
+  "label": "Wine and music in Nature",
+  "detail": "Study shows French or German music shifted wine sales in an English supermarket.",
+  "era": "1960-1999",
+  "source_url": "https://www.nature.com/articles/36484"
+ },
+ {
+  "date": "1998",
+  "label": "Memento released",
+  "detail": "Robert Michaels releases the album Utopia, later Service Canada's hold music.",
+  "source_url": "https://news.vice.com/en/article/dy8dga/the-story-behind-the-most-2020-song-the-service-canada-cerb-hold-music",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2002-09",
+  "label": "Comfort noise standard",
+  "detail": "RFC 3389 defines how VoIP carries comfort noise during silence.",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc3389",
+  "era": "2000-now"
+ },
+ {
+  "date": "2007",
+  "label": "Numbers or apologies?",
+  "detail": "Munichor and Rafaeli find telling callers their place in the queue cuts hang-ups far below music or apologies.",
+  "source_url": "https://serveng.technion.ac.il/files/Lectures/Munichor-Rafaeli-JAP-TeleWaiting.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2007",
+  "label": "HMRC hold music made",
+  "detail": "An HMRC telephony team builds its hold loop from samples.",
+  "source_url": "https://www.newstatesman.com/thestaggers/2024/05/hmrcs-hold-music-has-become-our-unofficial-national-anthem",
+  "era": "2000-now"
+ },
+ {
+  "date": "2009",
+  "label": "IRS drops The Nutcracker",
+  "detail": "The IRS replaces about 20 years of Tchaikovsky with One to One.",
+  "source_url": "https://www.columbian.com/news/2019/jan/05/if-the-hold-music-doesnt-bug-you-press-1/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2011-03-24",
+  "label": "Mood Media buys Muzak",
+  "detail": "Mood Media agrees to buy Muzak Holdings in a deal totaling $345 million.",
+  "era": "2000-now",
+  "source_url": "https://invidis.com/sixteen-nine/2011/03/24/muzak-sells-mood-media-305m-cash-deal/"
+ },
+ {
+  "date": "2012",
+  "label": "\"I'm On Hold\" written",
+  "detail": "Alex Cornell writes UberConference's hold song in one night and records it as a phone voice note.",
+  "source_url": "https://www.npr.org/2019/09/05/757544079/the-many-requirements-of-hold-music-a-genre-for-no-one",
+  "era": "2000-now"
+ },
+ {
+  "date": "2012-09",
+  "label": "Opus codec published",
+  "detail": "RFC 6716 defines the Opus codec, from narrowband speech to fullband stereo music.",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc6716",
+  "era": "2000-now"
+ },
+ {
+  "date": "2013-06-01",
+  "label": "Free queues in Germany",
+  "detail": "Queues on German special service numbers must be free to the caller or charged at a fixed price.",
+  "source_url": "https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2013/130528SpecialServiceNumberCallQueues.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2014-01-17",
+  "label": "This American Life airs the Opus No. 1 story",
+  "detail": "Episode 516 traces the Cisco hold tune to Carleton and Deel.",
+  "source_url": "https://www.thisamericanlife.org/516/transcript",
+  "era": "2000-now"
+ },
+ {
+  "date": "2014-01-27",
+  "label": "Cisco hold music goes viral",
+  "detail": "NBC reports on YouTube fans of \"Opus No. 1.\"",
+  "source_url": "https://www.nbcphiladelphia.com/news/national-international/ciscos-suddenly-hot-hold-music/2007818/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2014-09-11",
+  "label": "GSMA wideband guidance",
+  "detail": "GSMA IR.36 v3.0 sets out narrowband 300 to 3,400 Hz versus wideband 50 to 7,000 Hz.",
+  "source_url": "https://www.gsma.com/newsroom/wp-content/uploads/IR.36-v3.0.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2016-06-02",
+  "label": "M&S turns music off",
+  "detail": "Marks & Spencer says it will stop music in about 300 UK stores.",
+  "era": "2000-now",
+  "source_url": "https://www.irishtimes.com/business/retail-and-services/m-s-axes-background-music-in-response-to-customer-feedback-1.2669963"
+ },
+ {
+  "date": "2020-02",
+  "label": "DWP drops its Vivaldi loop",
+  "detail": "The UK Department for Work and Pensions says it will replace a 30-second loop of Vivaldi's Spring, used since 2006, with a 20-minute mix.",
+  "source_url": "https://classicfm.com/composers/vivaldi/dwp-drops-anxiety-inducing-spring-four-seasons",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-02-03",
+  "label": "DWP drops Vivaldi",
+  "detail": "The loop is replaced with a 20-minute mix of eight calming tracks after complaints of anxiety.",
+  "source_url": "https://classicfm.com/composers/vivaldi/dwp-drops-anxiety-inducing-spring-four-seasons",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-05-14",
+  "label": "Service Canada starts Memento",
+  "detail": "The pandemic benefit line begins playing Memento to callers.",
+  "source_url": "https://news.vice.com/en/article/dy8dga/the-story-behind-the-most-2020-song-the-service-canada-cerb-hold-music",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-07-30",
+  "label": "Mood Media Chapter 11",
+  "detail": "Mood Media files a prepackaged Chapter 11 to cut about $404 million of debt.",
+  "era": "2000-now",
+  "source_url": "https://www.businesswire.com/news/home/20200730005906/en/Mood-Media-Initiates-Next-Step-to-Implement-Prepackaged-Financial-Restructuring-Plan"
+ },
+ {
+  "date": "2020-09-16",
+  "label": "Cisco's 100 millionth IP phone",
+  "detail": "Cisco marks the milestone with a contest to replace Opus No. 1 for a month.",
+  "source_url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2020/m09/cisco-celebrates-sale-of-100-millionth-phone-with-contest-to-update-beloved-hold-music.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-09-30",
+  "label": "Google launches Hold for Me",
+  "detail": "Google Assistant waits on hold for Pixel users in the US.",
+  "source_url": "https://blog.google/products/pixel/hold-for-me/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-01-01",
+  "label": "GEMA Tarif W-Tel in force",
+  "detail": "Germany prices hold music at 182.40 euros a year per block of 30 trunk lines.",
+  "source_url": "https://www.gema.de/documents/d/guest/tarif_w_tel_version2",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-05-15",
+  "label": "798 years on hold",
+  "detail": "The UK National Audit Office reports callers spent 798 years on hold to HMRC in 2022-23.",
+  "source_url": "https://www.nao.org.uk/press-releases/taxpayers-let-down-by-poor-hmrc-customer-service/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-06-09",
+  "label": "Apple announces Hold Assist",
+  "detail": "iOS 26 alerts users when a live agent picks up.",
+  "source_url": "https://www.apple.com/ph/newsroom/2025/06/apple-elevates-the-iphone-experience-with-ios-26/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-10-21",
+  "label": "Canada audits CRA phone lines",
+  "detail": "The Auditor General reports 18 percent of callers reached an agent within 15 minutes in 2024-25.",
+  "source_url": "https://www.canada.ca/en/auditor-general/our-work/audit-reports/canada-revenue-agency-contact-centres.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-12-28",
+  "label": "Spain's three-minute rule",
+  "detail": "Ley 10/2025, published December 27, enters into force, requiring 95 percent of calls answered, on average, in under three minutes.",
+  "source_url": "https://boe.es/boe/dias/2025/12/27/pdfs/BOE-A-2025-26698.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-01-01",
+  "label": "Ireland's hold tariff starts",
+  "detail": "IMRO's Hold Music Tariff applies to systems with more than 10 lines, for new licenses and renewals.",
+  "source_url": "https://imro.ie/wp-content/uploads/2026/01/HM-Tariff-2026-DML-1.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-09-24",
+  "label": "Gemini waits on hold",
+  "detail": "Google tests Call for Me, which can call a business, navigate menus and wait on hold.",
+  "source_url": "https://techcrunch.com/2026/09/24/google-tests-letting-gemini-make-phone-calls-initially-for-us-pixel-owners/",
+  "era": "2000-now"
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "place": "United States",
+  "body": "ASCAP",
+  "covers": "Songs in ASCAP's repertoire performed to callers on hold",
+  "notes": "States that placing a caller on hold and transmitting music is a public performance; permission from ASCAP or the owner.",
+  "source_url": "https://www.ascap.com/help/ascap-licensing"
+ },
+ {
+  "place": "United States",
+  "body": "Global Music Rights",
+  "covers": "Songs in GMR's repertoire (more than 139,000)",
+  "notes": "Says music-on-hold needs a license; ASCAP, BMI and SESAC licenses do not cover GMR works.",
+  "source_url": "https://globalmusicrights.com/faq"
+ },
+ {
+  "place": "United States",
+  "body": "BMI",
+  "covers": "Songs in BMI's repertoire",
+  "notes": "Some premises licenses, such as the adult entertainment license filed in Colorado, include a music-on-hold system at the licensed premises.",
+  "source_url": "https://coloradosos.gov/pubs/performingRights/Files/2023/2023BMILicenses.pdf"
+ },
+ {
+  "place": "United Kingdom",
+  "body": "PRS for Music (via PPL PRS, TheMusicLicence)",
+  "covers": "Songs played to callers through a switchboard or equivalent",
+  "notes": "Tariff MH from January 1, 2026: 184.55 pounds a year up to 5 external lines; 133.00 pounds plus 6.25 pounds a line from 46 lines; ex VAT.",
+  "source_url": "https://pplprs.co.uk/wp-content/uploads/MH-2026-01-Tariff.pdf"
+ },
+ {
+  "place": "United Kingdom",
+  "body": "PPL (via PPL PRS, TheMusicLicence)",
+  "covers": "Sound recordings played through a music-on-hold system",
+  "notes": "Tariff PPLPP084, January 1 to December 31, 2025: 236.79 pounds a year for 1 to 5 external lines, plus 82.86 pounds per band of 15 lines above 45; ex VAT. A system that copies recordings into digital memory also needs a PPL dubbing licensee.",
+  "source_url": "https://pplprs.co.uk/wp-content/uploads/PPLPP084-Telephone-Music-on-Hold-26.pdf"
+ },
+ {
+  "place": "Ireland",
+  "body": "IMRO (with PPI, Dual Licence)",
+  "covers": "Hold music on systems with more than 10 lines",
+  "notes": "From January 1, 2026: lines 11 to 20 cost 164.53 euros a year, each further 10 lines adds 32.91 euros, plus VAT; the first 10 lines fall under IMRO's workplace, retail and food service tariffs. 60 percent surcharge if a business waits to be approached.",
+  "source_url": "https://imro.ie/wp-content/uploads/2026/01/HM-Tariff-2026-DML-1.pdf"
+ },
+ {
+  "place": "Canada",
+  "body": "SOCAN",
+  "covers": "Communicating SOCAN repertoire over a telephone on hold",
+  "notes": "Tariff 15.B: 94.51 dollars for one trunk line plus 2.09 dollars per additional trunk line; same rates in the 2012 to 2019 tariff published in the Canada Gazette on November 8, 2025.",
+  "source_url": "https://gazette.gc.ca/rp-pr/p1/2025/2025-11-08/html/sup3-eng.html"
+ },
+ {
+  "place": "Australia",
+  "body": "APRA and OneMusic Australia",
+  "covers": "Workplace music including the telephone on-hold system for external calls",
+  "notes": "Workplace and Telephone on Hold Music Licence; fees vary with use, paid monthly or annually; one-year term; Copyright Act 1968.",
+  "source_url": "https://ablis.business.gov.au/service/ag/licence-to-play-music-in-the-workplace/39533"
+ },
+ {
+  "place": "Australia and New Zealand",
+  "body": "APRA AMCOS",
+  "covers": "Distribution of music-on-hold fees",
+  "notes": "Shares out fees using a 4,000-premises survey, radio data and, for some AMCOS fees, Spotify and Apple Music data; paid quarterly.",
+  "source_url": "https://www.apraamcos.com.au/about/governance-policy/distribution-rules-practices/distribution-information-guides/music-on-hold"
+ },
+ {
+  "place": "Germany",
+  "body": "GEMA",
+  "covers": "Hold loops, answering machines and telecom services",
+  "notes": "Tarif W-Tel from January 1, 2023: 182.40 euros a year per started block of 30 trunk lines, net of VAT; 136.80 euros for nonprofit counseling hotlines; flat however many works are played.",
+  "source_url": "https://www.gema.de/documents/d/guest/tarif_w_tel_version2"
+ },
+ {
+  "place": "Austria",
+  "body": "AKM (acting also for Austro Mechana and LSG)",
+  "covers": "Hold music and the copy loaded into the phone system",
+  "notes": "Blanket license under the Tarif für Telefonwartemusik; the copy loaded into the phone system is allowed once AKM's surcharges are paid. Music used for advertising always needs the author's own permission.",
+  "source_url": "https://wko.at/oe/gewerbe-handwerk/film-musikwirtschaft/leitlinien-musik-in-telefonschleifen.pdf"
+ },
+ {
+  "place": "Switzerland",
+  "body": "SUISA (for five societies)",
+  "covers": "Music on hold under Common Tariff 3a",
+  "notes": "Based on the number of active lines on the exchange; one SUISA invoice settles the claims of ProLitteris, SUISA, SUISSIMAGE, SSA and SWISSPERFORM.",
+  "source_url": "https://www.suisa.ch/en/Kontakt-mit-FAQ-Main/FAQ-zu-Musiknutzungen-und-Lizenzen/FAQ-Hintergrundmusik.html"
+ },
+ {
+  "place": "Sweden",
+  "body": "Stim",
+  "covers": "Music in a telephone exchange",
+  "notes": "Priced by expected incoming calls: 1,246 kronor a year up to 5,000 calls in 2025.",
+  "source_url": "https://www.stim.se/en/prices-and-special-terms-and-conditions-for-music-in-telephone-exchange"
+ },
+ {
+  "place": "Netherlands",
+  "body": "Buma/Stemra",
+  "covers": "Music over telephone lines while callers wait",
+  "notes": "Annual minimum of 94.85 euros up to 50 lines, rising in steps of 50 lines; above 200 lines, 92.17 euros for every further 50; ex VAT.",
+  "source_url": "https://bumastemra.nl/app/uploads/BUM.431.26_01-Centrale-Doorgifte.pdf"
+ },
+ {
+  "place": "Luxembourg",
+  "body": "SACEM Luxembourg",
+  "covers": "Hold music from any source",
+  "notes": "2019 scale: 3.75 euros per phone station, minimum 56.25 euros a year covering up to 15 stations, ex VAT; the music can be changed at any time without new paperwork.",
+  "source_url": "https://www.sacem.lu/download/712/12-bareme-attente-telephonique-2019.pdf"
+ }
+]

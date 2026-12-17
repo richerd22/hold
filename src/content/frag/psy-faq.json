@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Does hold music make waiting feel shorter?",
+  "a": "Often, yes. Several studies found music led callers to underestimate how long they had waited, and the effect looks bigger when listeners enjoy the music.",
+  "section": "waiting"
+ },
+ {
+  "q": "Is silence better than hold music?",
+  "a": "It depends on the measure. On time actually waited, silence did worse: in a 1999 lab study, people waited the least with no music. On felt time it did better: a 2025 study of 2,540 people found silence produced the shortest perceived wait.",
+  "section": "waiting"
+ },
+ {
+  "q": "What keeps callers from hanging up?",
+  "a": "A sense of progress. In a 2007 field study, callers told their position in the queue hung up 35.9 percent of the time, against 69.4 percent for music alone.",
+  "section": "waiting"
+ },
+ {
+  "q": "What are Maister's principles of waiting?",
+  "a": "David Maister's 1985 essay set out eight propositions, including that occupied time feels shorter than unoccupied time and that uncertain and unexplained waits feel longer.",
+  "section": "waiting"
+ },
+ {
+  "q": "Do repeated 'please hold' messages help?",
+  "a": "Not necessarily. Researchers studying a year of bank call-center data suggested a message repeated about every 60 seconds briefly increased hang-ups.",
+  "section": "queue"
+ },
+ {
+  "q": "Is there a law on how long you can be kept on hold?",
+  "a": "Spain's Ley 10/2025 requires 95 percent of calls to be answered, on average, in under three minutes in covered sectors and larger companies. UK and EU consumer law limit what a helpline for an existing contract can charge, the basic rate, not how long it takes.",
+  "section": "queue"
+ },
+ {
+  "q": "What is a callback or virtual queue?",
+  "a": "A system that takes your number when the wait is long and rings you back when an agent is free, so you hold your place without holding the phone. AT&T Bell Laboratories filed a patent for one in 1991.",
+  "section": "queue"
+ },
+ {
+  "q": "Why do official hold-time figures disagree?",
+  "a": "Agencies count different things. The IRS level of service counts Accounts Management calls routed to an assistor, while the inspector general's level of access counts every dialed attempt during open hours.",
+  "section": "queue"
+ }
+]

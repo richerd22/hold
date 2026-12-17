@@ -1,0 +1,32 @@
+[
+ {
+  "title": "US Patent 3,246,082 - Telephone hold program system (Google Patents)",
+  "url": "https://patents.google.com/patent/US3246082A/en",
+  "why": "Levy's patent itself, with the drawings and every coupling method he proposed."
+ },
+ {
+  "title": "A Brief History of Hold Music (Smithsonian Magazine)",
+  "url": "https://www.smithsonianmag.com/innovation/a-brief-history-of-hold-music-from-early-patents-to-the-soundtrack-of-customer-service-purgatory-180989185/",
+  "why": "A recent history of hold music, including the sale of the patent and the hardware eras."
+ },
+ {
+  "title": "Your Call Is Important to Us (Slate)",
+  "url": "https://slate.com/culture/2014/09/history-of-hold-music-how-did-we-end-up-with-handel-tinkling-through-the-telephone.html",
+  "why": "Tom Vanderbilt on the history of hold music and research on how waiting feels."
+ },
+ {
+  "title": "The Many Requirements Of Hold Music, A Genre For No One (NPR)",
+  "url": "https://www.npr.org/2019/09/05/757544079/the-many-requirements-of-hold-music-a-genre-for-no-one",
+  "why": "How the people who sell hold audio choose music for funeral homes, insurers and collection agencies."
+ },
+ {
+  "title": "Cisco Unified CallManager Music On Hold guide",
+  "url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/admin/4_2_1/ccmfeat/fsmoh.html",
+  "why": "Cisco's own manual for how an IP phone system stores, streams and encodes hold audio."
+ },
+ {
+  "title": "Waiting Game (Los Angeles Business Journal)",
+  "url": "https://labusinessjournal.com/?p=26427",
+  "why": "A 2006 profile of one of the founders of the message-on-hold business, from eight-track to internet delivery."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Why does hold music sound so bad?",
+  "a": "Phone calls carry a narrow band built for voice, roughly 300 to 3,400 Hz, and many codecs model speech rather than music. Music is often compressed several times in a row and run through noise suppression that treats parts of it as noise.",
+  "section": "phone"
+ },
+ {
+  "q": "What frequency range does a phone call carry?",
+  "a": "A classic narrowband call is optimized for about 300 to 3,400 Hz. Wideband or HD Voice calls carry about 50 to 7,000 Hz.",
+  "section": "phone"
+ },
+ {
+  "q": "Why is hold music worse on a cell phone?",
+  "a": "Mobile networks and handsets emphasize voice frequencies and apply noise cancellation that can diminish or alter music.",
+  "section": "phone"
+ },
+ {
+  "q": "What is the difference between unicast and multicast hold music?",
+  "a": "Unicast sends each held caller a separate stream. Multicast sends one shared stream per audio source and codec to many callers, which saves bandwidth on networks that support it.",
+  "section": "phone"
+ },
+ {
+  "q": "What is the Cisco hold music called?",
+  "a": "It is Opus No. 1, the standard hold music on Cisco IP phones.",
+  "section": "opus"
+ },
+ {
+  "q": "Who wrote Opus No. 1?",
+  "a": "Tim Carleton and Darrick Deel, in 1989, when Carleton was 16. Deel later took it to Cisco as default hold music. Smithsonian and The Guardian credit Carleton alone.",
+  "section": "opus"
+ },
+ {
+  "q": "Did the Opus No. 1 composer get paid?",
+  "a": "Carleton said in 2014 he had made nothing from it. Global News later reported that Cisco now licenses the song from him and that he still owns it.",
+  "section": "opus"
+ },
+ {
+  "q": "What was the Service Canada hold music in 2020?",
+  "a": "It was Memento, from Toronto musician Robert Michaels' 1998 album Utopia.",
+  "section": "opus"
+ }
+]

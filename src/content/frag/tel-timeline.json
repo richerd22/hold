@@ -1,0 +1,72 @@
+[
+ {
+  "date": "1996-03",
+  "label": "G.729 standardized",
+  "detail": "The ITU's first listed version of the 8 kbit/s CS-ACELP speech codec.",
+  "source_url": "https://www.itu.int/rec/T-REC-G.729",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1998",
+  "label": "Memento released",
+  "detail": "Robert Michaels releases the album Utopia, later Service Canada's hold music.",
+  "source_url": "https://news.vice.com/en/article/dy8dga/the-story-behind-the-most-2020-song-the-service-canada-cerb-hold-music",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2002-09",
+  "label": "Comfort noise standard",
+  "detail": "RFC 3389 defines how VoIP carries comfort noise during silence.",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc3389",
+  "era": "2000-now"
+ },
+ {
+  "date": "2007",
+  "label": "HMRC hold music made",
+  "detail": "An HMRC telephony team builds its hold loop from samples.",
+  "source_url": "https://www.newstatesman.com/thestaggers/2024/05/hmrcs-hold-music-has-become-our-unofficial-national-anthem",
+  "era": "2000-now"
+ },
+ {
+  "date": "2009",
+  "label": "IRS drops The Nutcracker",
+  "detail": "The IRS replaces about 20 years of Tchaikovsky with One to One.",
+  "source_url": "https://www.columbian.com/news/2019/jan/05/if-the-hold-music-doesnt-bug-you-press-1/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2012-09",
+  "label": "Opus codec published",
+  "detail": "RFC 6716 defines the Opus codec, from narrowband speech to fullband stereo music.",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc6716",
+  "era": "2000-now"
+ },
+ {
+  "date": "2014-01-17",
+  "label": "This American Life airs the Opus No. 1 story",
+  "detail": "Episode 516 traces the Cisco hold tune to Carleton and Deel.",
+  "source_url": "https://www.thisamericanlife.org/516/transcript",
+  "era": "2000-now"
+ },
+ {
+  "date": "2014-09-11",
+  "label": "GSMA wideband guidance",
+  "detail": "GSMA IR.36 v3.0 sets out narrowband 300 to 3,400 Hz versus wideband 50 to 7,000 Hz.",
+  "source_url": "https://www.gsma.com/newsroom/wp-content/uploads/IR.36-v3.0.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-05-14",
+  "label": "Service Canada starts Memento",
+  "detail": "The pandemic benefit line begins playing Memento to callers.",
+  "source_url": "https://news.vice.com/en/article/dy8dga/the-story-behind-the-most-2020-song-the-service-canada-cerb-hold-music",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-09-16",
+  "label": "Cisco's 100 millionth IP phone",
+  "detail": "Cisco marks the milestone with a contest to replace Opus No. 1 for a month.",
+  "source_url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2020/m09/cisco-celebrates-sale-of-100-millionth-phone-with-contest-to-update-beloved-hold-music.html",
+  "era": "2000-now"
+ }
+]

@@ -1,0 +1,76 @@
+{
+ "title": "The Hold: how hold music works - the patent, Muzak, Opus No. 1, phone lines, waiting and who gets paid",
+ "description": "An independent, cited field guide to on-hold music and waiting: the 1960s patent, Muzak and business music, how hold music squeezes through a phone line, Opus No. 1 and the tracks everyone knows, what research says about waiting, queue messages, licensing and royalties, and what comes next.",
+ "paths": [
+  {
+   "who": "Just spent an hour on hold",
+   "title": "The wait",
+   "blurb": "Why it plays, why it sounds like that, and what research says about waiting.",
+   "slugs": [
+    "basics",
+    "phone",
+    "waiting"
+   ]
+  },
+  {
+   "who": "Runs a phone line",
+   "title": "The setup",
+   "blurb": "Hold audio, queue messages and the licenses you need.",
+   "slugs": [
+    "phone",
+    "queue",
+    "rights"
+   ]
+  },
+  {
+   "who": "Loves a weird history",
+   "title": "The archive",
+   "blurb": "The patent, Muzak and Opus No. 1.",
+   "slugs": [
+    "history",
+    "muzak",
+    "opus"
+   ]
+  },
+  {
+   "who": "Makes music",
+   "title": "The royalties",
+   "blurb": "Who gets paid, business music and hold tracks that went viral.",
+   "slugs": [
+    "rights",
+    "stores",
+    "culture"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do businesses play hold music?",
+   "a": "To tell callers the line is still open. Silence makes people think they've been cut off, so businesses fill the gap with music, messages or a tone."
+  },
+  {
+   "q": "Who invented hold music?",
+   "a": "Alfred Levy filed the patent that put a program source on a held line on March 26, 1962; it was granted on April 12, 1966. The story of how he got the idea is industry folklore."
+  },
+  {
+   "q": "Why does hold music sound so bad?",
+   "a": "A classic phone call carries roughly 300 to 3,400 Hz, cut to fit the human voice, and the codecs that squeeze calls onto networks were built for speech, not instruments."
+  },
+  {
+   "q": "What is the Cisco hold music called?",
+   "a": "\"Opus No. 1,\" recorded in 1989 by Tim Carleton with his friend Darrick Deel, and later used as default hold music on Cisco phone systems."
+  },
+  {
+   "q": "Is Muzak the same as hold music?",
+   "a": "No. Muzak began as music sent over wires to factories, offices and shops, and became a byword for background music; hold music is whatever plays to a caller waiting on a phone line."
+  },
+  {
+   "q": "Does a business need a license to play music on hold?",
+   "a": "In the US, the UK, Canada, Australia and much of Europe, playing recorded music to callers counts as a public performance, so a license is usually needed. General information, not legal advice."
+  },
+  {
+   "q": "Does music make a wait feel shorter?",
+   "a": "Studies have found music, silence and messages change how long a wait feels and how many callers hang up, but the effects depend on the music and the caller. The studies page lists the research."
+  }
+ ]
+}

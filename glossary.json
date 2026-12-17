@@ -1,0 +1,506 @@
+[
+ {
+  "term": "Abandoned call",
+  "definition": "A call in which the caller hangs up while waiting in the queue, before reaching an agent.",
+  "section": "queue",
+  "source_url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Brown-etal-CCdata.pdf"
+ },
+ {
+  "term": "Ambient music",
+  "definition": "Brian Eno's term for music meant to accommodate many levels of attention, introduced with Music for Airports in 1978.",
+  "section": "stores",
+  "source_url": "https://www.smithsonianmag.com/arts-culture/music-for-airports-soothes-the-savage-passenger-116079759/"
+ },
+ {
+  "term": "AMR-WB",
+  "definition": "The wideband mobile speech codec specified in 3GPP Release 5: 6.6 to 23.85 kbps, sampled at 16 kHz.",
+  "section": "phone",
+  "source_url": "https://www.gsma.com/newsroom/wp-content/uploads/IR.36-v3.0.pdf"
+ },
+ {
+  "term": "Audio architect",
+  "definition": "Muzak's 1990s title for the programmers who built playlists for business clients.",
+  "section": "muzak",
+  "source_url": "https://us.moodmedia.com/blog/history-of-muzak/"
+ },
+ {
+  "term": "Automatic call distributor (ACD)",
+  "definition": "A switching system that holds incoming calls in a queue and passes each to the next available agent, first in, first out in the 1976 Bell Labs design.",
+  "section": "queue",
+  "source_url": "https://patents.google.com/patent/US4048452A/en"
+ },
+ {
+  "term": "Average maximum call capacity",
+  "definition": "How PRS measures an IP phone system for hold-music fees: the average of the most separate calls the system is programmed to accept at once.",
+  "section": "rights",
+  "source_url": "https://pplprs.co.uk/wp-content/uploads/MH-2025-01-Tariff.pdf"
+ },
+ {
+  "term": "Basic rate",
+  "definition": "Under UK consumer law and Article 21 of the EU Consumer Rights Directive, the most a trader's helpline for an existing contract may cost a caller.",
+  "section": "queue",
+  "source_url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/41/made"
+ },
+ {
+  "term": "Business music service",
+  "definition": "A company that supplies licensed playlists, players and messaging to shops, restaurants and hotels.",
+  "section": "stores",
+  "source_url": "https://www.soundtrack.io/"
+ },
+ {
+  "term": "Callback",
+  "definition": "A system that takes the caller's number when the wait is long, disconnects and rings back when an agent is free.",
+  "section": "queue",
+  "source_url": "https://patents.google.com/patent/US5311574"
+ },
+ {
+  "term": "Callback option",
+  "definition": "A queue feature that lets a caller hang up and be called back instead of holding; a US bank study found 37 percent of callers offered one accepted it.",
+  "section": "culture",
+  "source_url": "https://www.kenan-flagler.unc.edu/news/dont-call-us/"
+ },
+ {
+  "term": "Cheap talk",
+  "definition": "An economics term for messages that cost little to send, bind no one and cannot be checked; applied to vague delay announcements.",
+  "section": "queue",
+  "source_url": "https://insight.kellogg.northwestern.edu/article/we_will_be_right_with_you"
+ },
+ {
+  "term": "Comfort noise",
+  "definition": "Low-level background noise generated at the receiving end when a voice activity detector stops sending audio.",
+  "section": "phone",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc3389"
+ },
+ {
+  "term": "Comfort tone",
+  "definition": "A faint tone added to a quiet line so the caller knows the connection is still live.",
+  "section": "basics",
+  "source_url": "https://www.npr.org/2019/09/05/757544079/the-many-requirements-of-hold-music-a-genre-for-no-one"
+ },
+ {
+  "term": "Common Tariff 3a",
+  "definition": "The Swiss tariff that covers music on hold, based on active lines on the exchange; one SUISA invoice settles the claims of five collecting societies.",
+  "section": "rights",
+  "source_url": "https://www.suisa.ch/en/Kontakt-mit-FAQ-Main/FAQ-zu-Musiknutzungen-und-Lizenzen/FAQ-Hintergrundmusik.html"
+ },
+ {
+  "term": "Congestion messaging",
+  "definition": "Services Australia's messaging to callers when its phone lines are congested; over 9 million customers received it in October 2023.",
+  "section": "queue",
+  "source_url": "https://anao.gov.au/work/performance-audit/management-of-services-australias-smart-centres-telephony-services"
+ },
+ {
+  "term": "CS-ACELP",
+  "definition": "Conjugate-structure algebraic-code-excited linear prediction, the speech-modeling method inside G.729.",
+  "section": "phone",
+  "source_url": "https://www.itu.int/rec/T-REC-G.729"
+ },
+ {
+  "term": "dBFS",
+  "definition": "Decibels relative to full digital scale; one phone maker normalized its hold files to -6 dBFS and offered a -12 dBFS set.",
+  "section": "phone",
+  "source_url": "https://kb.vertical.com/help/default-music-on-hold-files-are-reported-as-too-loud"
+ },
+ {
+  "term": "Delay announcement",
+  "definition": "A recorded message that tells waiting callers something about the likely delay.",
+  "section": "queue",
+  "source_url": "https://ideas.repec.org/a/inm/ormnsc/v63y2017i1p1-20.html"
+ },
+ {
+  "term": "Distribution by analogy",
+  "definition": "Paying out license fees using stand-in data, such as radio play or streaming figures, when nobody reports the actual hold playlists.",
+  "section": "rights",
+  "source_url": "https://www.apraamcos.com.au/about/governance-policy/distribution-rules-practices/distribution-information-guides/music-on-hold"
+ },
+ {
+  "term": "Dual Licence Contract",
+  "definition": "Ireland's combined contract between a business, IMRO (songs) and PPI (recordings), which includes IMRO's Hold Music Tariff.",
+  "section": "rights",
+  "source_url": "https://imro.ie/wp-content/uploads/2026/01/HM-Tariff-2026-DML-1.pdf"
+ },
+ {
+  "term": "Dubbing license",
+  "definition": "In the UK, PPL's requirement that a phone system copying a recording into digital memory use a PPL dubbing licensee, on top of the license to play it.",
+  "section": "rights",
+  "source_url": "https://pplprs.co.uk/wp-content/uploads/PPLPP084-Telephone-Music-on-Hold-26.pdf"
+ },
+ {
+  "term": "Elevator music",
+  "definition": "Instrumental arrangements of popular songs piped into elevators or stores; first known use 1963.",
+  "section": "muzak",
+  "source_url": "https://www.merriam-webster.com/dictionary/elevator%20music"
+ },
+ {
+  "term": "Estimation error",
+  "definition": "The gap between how long a caller thinks they waited and how long they actually waited.",
+  "section": "waiting",
+  "source_url": "https://scholars.georgiasouthern.edu/en/publications/closing-the-gap-between-perceived-and-actual-waiting-times-in-a-c/"
+ },
+ {
+  "term": "Expected wait time",
+  "definition": "An estimate of how long a caller will wait, often calculated from how fast calls advance through queue positions.",
+  "section": "queue",
+  "source_url": "https://patents.google.com/patent/US5506898"
+ },
+ {
+  "term": "Fixed audio source",
+  "definition": "A live hold-music feed, such as a radio, looping tape or CD player, connected through a sound card or port rather than stored as files.",
+  "section": "history",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/admin/4_2_1/ccmfeat/fsmoh.html"
+ },
+ {
+  "term": "FM1",
+  "definition": "Foreground Music One, the original-recordings program Muzak launched after merging with Yesco in 1986.",
+  "section": "muzak",
+  "source_url": "https://us.moodmedia.com/blog/history-of-muzak/"
+ },
+ {
+  "term": "Foreground music",
+  "definition": "Original artist recordings played in businesses, as opposed to specially arranged instrumentals; Yesco sold it from the late 1960s and Muzak moved to it in the 1980s.",
+  "section": "muzak",
+  "source_url": "https://daily.redbullmusicacademy.com/2012/09/history-of-muzak"
+ },
+ {
+  "term": "G.711",
+  "definition": "The ITU's plain pulse code modulation codec for voice: 8-bit samples on an 8 kHz clock, 64 kbit/s.",
+  "section": "phone",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc3551"
+ },
+ {
+  "term": "G.722",
+  "definition": "An ITU wideband codec, 7 kHz audio within 64 kbit/s, sampled at 16 kHz.",
+  "section": "phone",
+  "source_url": "https://www.itu.int/rec/T-REC-G.722"
+ },
+ {
+  "term": "G.729",
+  "definition": "An 8 kbit/s ITU speech codec using CS-ACELP; Cisco says it gives only marginal fidelity for music.",
+  "section": "phone",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/srnd/5x/50moh.html"
+ },
+ {
+  "term": "Hold Assist",
+  "definition": "Apple's iOS 26 feature, announced June 9, 2025, that notifies the user when a live agent is available after a hold.",
+  "section": "culture",
+  "source_url": "https://www.apple.com/ph/newsroom/2025/06/apple-elevates-the-iphone-experience-with-ios-26/"
+ },
+ {
+  "term": "Hold for Me",
+  "definition": "Google's 2020 Pixel feature in which Google Assistant waits on hold for the user and alerts them when a person comes on the line.",
+  "section": "culture",
+  "source_url": "https://blog.google/products/pixel/hold-for-me/"
+ },
+ {
+  "term": "Hold key",
+  "definition": "The button on a multi-line telephone that keeps a call connected while the handset is used for something else.",
+  "section": "history",
+  "source_url": "https://patents.google.com/patent/US2536829"
+ },
+ {
+  "term": "Hold resistor",
+  "definition": "The resistor a holding circuit bridges across a held line to imitate the handset, so the central office keeps the call connected.",
+  "section": "history",
+  "source_url": "https://patents.google.com/patent/US3246082A/en"
+ },
+ {
+  "term": "Holdwave",
+  "definition": "An internet label for music in the style of hold music; Boing Boing called Opus No. 1 its \"quintessential example.\"",
+  "section": "opus",
+  "source_url": "https://boingboing.net/2020/07/30/listen-to-one-hour-of-very-fam.html"
+ },
+ {
+  "term": "Industrial music",
+  "definition": "Planned music played in factories in the 1940s to raise production, programmed in short timed doses.",
+  "section": "muzak",
+  "source_url": "https://time.com/archive/6771432/music-productive-melody"
+ },
+ {
+  "term": "Key system",
+  "definition": "A small-office phone system with line and hold keys on each set, so a call can be answered, held or picked up from more than one phone.",
+  "section": "history",
+  "source_url": "https://patents.google.com/patent/US3909553A"
+ },
+ {
+  "term": "Level of access",
+  "definition": "An inspector-general measure dividing all calls that got help, including automated help, by all dialed attempts during open hours.",
+  "section": "queue",
+  "source_url": "https://www.tigta.gov/sites/default/files/reports/2025-09/2025400048fr.pdf"
+ },
+ {
+  "term": "Level of service",
+  "definition": "The IRS's primary phone measure, counting calls to its Accounts Management lines that are routed to an assistor and receive help.",
+  "section": "queue",
+  "source_url": "https://www.tigta.gov/sites/default/files/reports/2025-09/2025400048fr.pdf"
+ },
+ {
+  "term": "Line card",
+  "definition": "The circuit card in a key system that handles one outside line; music-on-hold versions couple an audio source onto the held line.",
+  "section": "history",
+  "source_url": "https://patents.google.com/patent/US3909553A"
+ },
+ {
+  "term": "Message on hold",
+  "definition": "Recorded sales or information messages played to callers on hold, often mixed with music; the Smithsonian holds a unit from about 1993 built for the job.",
+  "section": "culture",
+  "source_url": "https://www.si.edu/object/nmah_1211702"
+ },
+ {
+  "term": "Mode",
+  "definition": "Whether music is in a major or minor key; one store study found tempo changed sales only in minor mode.",
+  "section": "stores",
+  "source_url": "https://core.ac.uk/download/159146252.pdf"
+ },
+ {
+  "term": "Mu-law and A-law",
+  "definition": "The two companding variants of G.711 (two ways of fitting loud and quiet sounds into 8 bits), carried in VoIP as PCMU and PCMA.",
+  "section": "phone",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc3551"
+ },
+ {
+  "term": "Multicast hold music",
+  "definition": "One stream per audio source and codec is shared by many held callers, saving bandwidth on networks that support it.",
+  "section": "phone",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/srnd/5x/50moh.html"
+ },
+ {
+  "term": "Music fit",
+  "definition": "How well music matches a brand or product; studies link matching music to choices such as French wine with French music.",
+  "section": "stores",
+  "source_url": "https://www.nature.com/articles/36484"
+ },
+ {
+  "term": "Music on hold",
+  "definition": "Recorded music or audio played to callers while they are on hold.",
+  "section": "rights",
+  "source_url": "https://pplprs.co.uk/?p=11085"
+ },
+ {
+  "term": "Music on hold (MOH)",
+  "definition": "Audio played to a caller whose call has been placed on hold, supplied by the phone system from files, a live source or a stream.",
+  "section": "basics",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/admin/4_2_1/ccmfeat/fsmoh.html"
+ },
+ {
+  "term": "Muzak",
+  "definition": "Trademarked name for the wired and later satellite background music service named in 1934, from music plus Kodak; also used loosely for any recorded background music.",
+  "section": "muzak",
+  "source_url": "https://www.merriam-webster.com/dictionary/Muzak"
+ },
+ {
+  "term": "Narrowband",
+  "definition": "The classic telephone band, optimized for roughly 300 to 3,400 Hz.",
+  "section": "phone",
+  "source_url": "https://www.gsma.com/newsroom/wp-content/uploads/IR.36-v3.0.pdf"
+ },
+ {
+  "term": "Network hold",
+  "definition": "Hold that happens during a transfer, conference or call park, as opposed to a user pressing the hold button.",
+  "section": "basics",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/admin/4_2_1/ccmfeat/fsmoh.html"
+ },
+ {
+  "term": "Opus (codec)",
+  "definition": "An IETF codec from 2012 that runs from 6 kbit/s speech to 510 kbit/s stereo music; unrelated to Opus No. 1.",
+  "section": "phone",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc6716"
+ },
+ {
+  "term": "Opus No. 1",
+  "definition": "Tim Carleton's 1989 synthesizer instrumental that became Cisco's default hold music and a long-running internet favorite.",
+  "section": "culture",
+  "source_url": "https://www.smithsonianmag.com/innovation/a-brief-history-of-hold-music-from-early-patents-to-the-soundtrack-of-customer-service-purgatory-180989185/"
+ },
+ {
+  "term": "Patience",
+  "definition": "In call-center research, how long a caller is willing to wait before hanging up.",
+  "section": "waiting",
+  "source_url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Brown-etal-CCdata.pdf"
+ },
+ {
+  "term": "Performing rights organization",
+  "definition": "A PRO: a body that licenses public performance for the songwriters and publishers it represents. In the US that means ASCAP, BMI, SESAC and GMR, and none covers another's songs.",
+  "section": "rights",
+  "source_url": "https://globalmusicrights.com/faq"
+ },
+ {
+  "term": "Prepackaged Chapter 11",
+  "definition": "A US bankruptcy filing in which creditors agree a restructuring plan before filing; Mood Media used one in 2020.",
+  "section": "muzak",
+  "source_url": "https://www.businesswire.com/news/home/20200730005906/en/Mood-Media-Initiates-Next-Step-to-Implement-Prepackaged-Financial-Restructuring-Plan"
+ },
+ {
+  "term": "Prospective and retrospective time estimates",
+  "definition": "Judgments of duration made when people know in advance they will be asked (prospective) or only afterward (retrospective).",
+  "section": "waiting",
+  "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11373168/"
+ },
+ {
+  "term": "Public performance",
+  "definition": "Playing or transmitting a copyrighted work to the public; in US law this includes transmitting it to people in separate places or at different times, which is why a single caller on hold counts.",
+  "section": "rights",
+  "source_url": "https://www.law.cornell.edu/uscode/text/17/101"
+ },
+ {
+  "term": "Public performance license",
+  "definition": "Permission from a collecting society to play music in a public or business space, needed in addition to a music source.",
+  "section": "stores",
+  "source_url": "https://www.soundtrack.io/"
+ },
+ {
+  "term": "Queue location information",
+  "definition": "A message telling a caller their position in the line, such as how many callers are ahead.",
+  "section": "waiting",
+  "source_url": "https://serveng.technion.ac.il/files/Lectures/Munichor-Rafaeli-JAP-TeleWaiting.pdf"
+ },
+ {
+  "term": "Royalty-free music",
+  "definition": "Music whose owner charges no per-play royalties. Someone still owns it, and anything else a business uploads is the business's to clear.",
+  "section": "rights",
+  "source_url": "https://learn.microsoft.com/en-us/microsoftteams/music-on-hold"
+ },
+ {
+  "term": "SampleAudioSource",
+  "definition": "The name of the default audio source, ID 1, in Cisco's call-manager music-on-hold setup.",
+  "section": "phone",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/srnd/5x/50moh.html"
+ },
+ {
+  "term": "Silent hold",
+  "definition": "A held call with nothing played to the caller, the usual practice before hold music.",
+  "section": "basics",
+  "source_url": "https://www.kuer.org/2014-09-14/your-call-is-important-which-is-why-you-hear-music"
+ },
+ {
+  "term": "Social injustice (in queues)",
+  "definition": "Richard Larson's term for the anger people feel when first-come, first-served order is broken.",
+  "section": "waiting",
+  "source_url": "https://ideas.repec.org/a/inm/oropre/v35y1987i6p895-905.html"
+ },
+ {
+  "term": "Stimulus Progression",
+  "definition": "Muzak's method of sequencing music in 15-minute blocks that grew more energetic, sold as a way to counter workday slumps; dated to the 1940s by most histories and the 1950s by the company.",
+  "section": "muzak",
+  "source_url": "https://www.history.com/articles/muzak-invention-army-general"
+ },
+ {
+  "term": "Tandem coding",
+  "definition": "Audio decoded and re-encoded by several codecs in a row on its way to the caller, losing quality at each step.",
+  "section": "phone",
+  "source_url": "https://www.soundandvision.com/content/your-call-important-us-representative-will-be-you-shortly"
+ },
+ {
+  "term": "Tarif W-Tel",
+  "definition": "GEMA's German tariff for music in telephone hold loops, answering machines and telecom services, charged per started block of 30 trunk lines.",
+  "section": "rights",
+  "source_url": "https://www.gema.de/documents/d/guest/tarif_w_tel_version2"
+ },
+ {
+  "term": "Tariff MH",
+  "definition": "PRS for Music's music-on-hold tariff, charged by the number of external lines carrying music to callers.",
+  "section": "rights",
+  "source_url": "https://pplprs.co.uk/wp-content/uploads/MH-2026-01-Tariff.pdf"
+ },
+ {
+  "term": "Telephone hold program system",
+  "definition": "The title of Alfred Levy's US Patent 3,246,082, filed March 26, 1962, and granted April 12, 1966, which switched a program source onto a held line.",
+  "section": "history",
+  "source_url": "https://patents.google.com/patent/US3246082A/en"
+ },
+ {
+  "term": "Tempo",
+  "definition": "The speed of music in beats per minute; store studies compare slow playlists near 85 BPM with fast ones near 160 BPM.",
+  "section": "stores",
+  "source_url": "https://core.ac.uk/download/159146252.pdf"
+ },
+ {
+  "term": "TheMusicLicence",
+  "definition": "The UK license sold by PPL PRS Ltd that bundles PRS for Music (songs) and PPL (recordings) for businesses, including music on hold.",
+  "section": "rights",
+  "source_url": "https://pplprs.co.uk/?p=11085"
+ },
+ {
+  "term": "Théâtrophone",
+  "definition": "An 1881 system by Clément Ader that let listeners hear live performances over telephone lines.",
+  "section": "history",
+  "source_url": "https://www.historytoday.com/archive/months-past/first-live-streaming"
+ },
+ {
+  "term": "Tone on hold",
+  "definition": "A repeating tone a held caller hears instead of music, for example when a phone can't receive multicast music on hold.",
+  "section": "phone",
+  "source_url": "https://cisco.com/en/US/docs/voice_ip_comm/cucme/admin/configuration/guide/cmemoh.html"
+ },
+ {
+  "term": "Transcription library",
+  "definition": "A business music company's archive of recordings made for its service; Muzak's passed 7,500 recordings in the 1940s.",
+  "section": "muzak",
+  "source_url": "https://us.moodmedia.com/blog/history-of-muzak/"
+ },
+ {
+  "term": "Trunk line",
+  "definition": "A telephone line linking a business's switching equipment to the public telephone network; the unit SOCAN and GEMA use to price hold music.",
+  "section": "rights",
+  "source_url": "https://www.socan.com/wp-content/uploads/2023/07/Tariff-15.B-GAZETTE-2009-2011-CONDENSED.pdf"
+ },
+ {
+  "term": "Unicast and multicast hold",
+  "definition": "Two ways an IP phone system sends hold audio: a separate stream for each caller, or one shared stream for many callers.",
+  "section": "history",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/admin/4_2_1/ccmfeat/fsmoh.html"
+ },
+ {
+  "term": "Unicast hold music",
+  "definition": "Each held caller gets a separate audio stream from the music-on-hold server.",
+  "section": "phone",
+  "source_url": "https://www.cisco.com/en/US/docs/voice_ip_comm/cucm/srnd/5x/50moh.html"
+ },
+ {
+  "term": "Virtual queuing",
+  "definition": "A term for holding a caller's place in line without keeping them on the phone; one callback company says it coined it.",
+  "section": "queue",
+  "source_url": "https://www.businesswire.com/news/home/20200226005615/en"
+ },
+ {
+  "term": "Virtual waiting room",
+  "definition": "Services Australia's system for booking callers into a queue; over 9,400,000 customers were booked into one in October 2023.",
+  "section": "queue",
+  "source_url": "https://anao.gov.au/work/performance-audit/management-of-services-australias-smart-centres-telephony-services"
+ },
+ {
+  "term": "Waiting time filler",
+  "definition": "Whatever a caller hears while on hold, such as music, apologies or queue information.",
+  "section": "waiting",
+  "source_url": "https://serveng.technion.ac.il/files/Lectures/Munichor-Rafaeli-JAP-TeleWaiting.pdf"
+ },
+ {
+  "term": "waitUrl",
+  "definition": "In Twilio, the address of the audio or script played to callers waiting in a queue.",
+  "section": "phone",
+  "source_url": "https://www.twilio.com/docs/voice/twiml/enqueue.md"
+ },
+ {
+  "term": "Warteschleife",
+  "definition": "German for a phone queue or hold loop; since June 1, 2013, queues on German special service numbers must be free or fixed-price.",
+  "section": "basics",
+  "source_url": "https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2013/130528SpecialServiceNumberCallQueues.html"
+ },
+ {
+  "term": "Wideband (HD Voice)",
+  "definition": "Calling that carries roughly 50 to 7,000 Hz, so consonants and music above 3,400 Hz get through.",
+  "section": "phone",
+  "source_url": "https://www.gsma.com/newsroom/wp-content/uploads/IR.36-v3.0.pdf"
+ },
+ {
+  "term": "Wired Radio",
+  "definition": "The company formed from George Owen Squier's patents for sending music over electrical wires, renamed Muzak in 1934.",
+  "section": "muzak",
+  "source_url": "https://us.moodmedia.com/blog/history-of-muzak/"
+ },
+ {
+  "term": "Wired wireless",
+  "definition": "Squier's own name for sending radio-style programs down wires instead of through the air.",
+  "section": "muzak",
+  "source_url": "https://www.history.com/articles/muzak-invention-army-general"
+ }
+]

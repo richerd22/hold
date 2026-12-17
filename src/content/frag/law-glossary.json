@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Public performance",
+  "definition": "Playing or transmitting a copyrighted work to the public; in US law this includes transmitting it to people in separate places or at different times, which is why a single caller on hold counts.",
+  "section": "rights",
+  "source_url": "https://www.law.cornell.edu/uscode/text/17/101"
+ },
+ {
+  "term": "Music on hold",
+  "definition": "Recorded music or audio played to callers while they are on hold.",
+  "section": "rights",
+  "source_url": "https://pplprs.co.uk/?p=11085"
+ },
+ {
+  "term": "Performing rights organization",
+  "definition": "A PRO: a body that licenses public performance for the songwriters and publishers it represents. In the US that means ASCAP, BMI, SESAC and GMR, and none covers another's songs.",
+  "section": "rights",
+  "source_url": "https://globalmusicrights.com/faq"
+ },
+ {
+  "term": "TheMusicLicence",
+  "definition": "The UK license sold by PPL PRS Ltd that bundles PRS for Music (songs) and PPL (recordings) for businesses, including music on hold.",
+  "section": "rights",
+  "source_url": "https://pplprs.co.uk/?p=11085"
+ },
+ {
+  "term": "Tariff MH",
+  "definition": "PRS for Music's music-on-hold tariff, charged by the number of external lines carrying music to callers.",
+  "section": "rights",
+  "source_url": "https://pplprs.co.uk/wp-content/uploads/MH-2026-01-Tariff.pdf"
+ },
+ {
+  "term": "Trunk line",
+  "definition": "A telephone line linking a business's switching equipment to the public telephone network; the unit SOCAN and GEMA use to price hold music.",
+  "section": "rights",
+  "source_url": "https://www.socan.com/wp-content/uploads/2023/07/Tariff-15.B-GAZETTE-2009-2011-CONDENSED.pdf"
+ },
+ {
+  "term": "Average maximum call capacity",
+  "definition": "How PRS measures an IP phone system for hold-music fees: the average of the most separate calls the system is programmed to accept at once.",
+  "section": "rights",
+  "source_url": "https://pplprs.co.uk/wp-content/uploads/MH-2025-01-Tariff.pdf"
+ },
+ {
+  "term": "Dubbing license",
+  "definition": "In the UK, PPL's requirement that a phone system copying a recording into digital memory use a PPL dubbing licensee, on top of the license to play it.",
+  "section": "rights",
+  "source_url": "https://pplprs.co.uk/wp-content/uploads/PPLPP084-Telephone-Music-on-Hold-26.pdf"
+ },
+ {
+  "term": "Tarif W-Tel",
+  "definition": "GEMA's German tariff for music in telephone hold loops, answering machines and telecom services, charged per started block of 30 trunk lines.",
+  "section": "rights",
+  "source_url": "https://www.gema.de/documents/d/guest/tarif_w_tel_version2"
+ },
+ {
+  "term": "Common Tariff 3a",
+  "definition": "The Swiss tariff that covers music on hold, based on active lines on the exchange; one SUISA invoice settles the claims of five collecting societies.",
+  "section": "rights",
+  "source_url": "https://www.suisa.ch/en/Kontakt-mit-FAQ-Main/FAQ-zu-Musiknutzungen-und-Lizenzen/FAQ-Hintergrundmusik.html"
+ },
+ {
+  "term": "Dual Licence Contract",
+  "definition": "Ireland's combined contract between a business, IMRO (songs) and PPI (recordings), which includes IMRO's Hold Music Tariff.",
+  "section": "rights",
+  "source_url": "https://imro.ie/wp-content/uploads/2026/01/HM-Tariff-2026-DML-1.pdf"
+ },
+ {
+  "term": "Distribution by analogy",
+  "definition": "Paying out license fees using stand-in data, such as radio play or streaming figures, when nobody reports the actual hold playlists.",
+  "section": "rights",
+  "source_url": "https://www.apraamcos.com.au/about/governance-policy/distribution-rules-practices/distribution-information-guides/music-on-hold"
+ },
+ {
+  "term": "Royalty-free music",
+  "definition": "Music whose owner charges no per-play royalties. Someone still owns it, and anything else a business uploads is the business's to clear.",
+  "section": "rights",
+  "source_url": "https://learn.microsoft.com/en-us/microsoftteams/music-on-hold"
+ },
+ {
+  "term": "Opus No. 1",
+  "definition": "Tim Carleton's 1989 synthesizer instrumental that became Cisco's default hold music and a long-running internet favorite.",
+  "section": "culture",
+  "source_url": "https://www.smithsonianmag.com/innovation/a-brief-history-of-hold-music-from-early-patents-to-the-soundtrack-of-customer-service-purgatory-180989185/"
+ },
+ {
+  "term": "Hold for Me",
+  "definition": "Google's 2020 Pixel feature in which Google Assistant waits on hold for the user and alerts them when a person comes on the line.",
+  "section": "culture",
+  "source_url": "https://blog.google/products/pixel/hold-for-me/"
+ },
+ {
+  "term": "Hold Assist",
+  "definition": "Apple's iOS 26 feature, announced June 9, 2025, that notifies the user when a live agent is available after a hold.",
+  "section": "culture",
+  "source_url": "https://www.apple.com/ph/newsroom/2025/06/apple-elevates-the-iphone-experience-with-ios-26/"
+ },
+ {
+  "term": "Callback option",
+  "definition": "A queue feature that lets a caller hang up and be called back instead of holding; a US bank study found 37 percent of callers offered one accepted it.",
+  "section": "culture",
+  "source_url": "https://www.kenan-flagler.unc.edu/news/dont-call-us/"
+ },
+ {
+  "term": "Message on hold",
+  "definition": "Recorded sales or information messages played to callers on hold, often mixed with music; the Smithsonian holds a unit from about 1993 built for the job.",
+  "section": "culture",
+  "source_url": "https://www.si.edu/object/nmah_1211702"
+ }
+]

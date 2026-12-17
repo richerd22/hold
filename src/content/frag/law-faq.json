@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Do I need a license to play music on hold?",
+  "a": "Usually, if the music is under copyright and you do not own it. ASCAP, GMR, PPL PRS and others treat music on hold as a public performance. This is general information, not legal advice.",
+  "section": "rights"
+ },
+ {
+  "q": "Can I use the radio as my hold music?",
+  "a": "Usually not on its own. A station's broadcast license does not ordinarily cover a business retransmitting that programming to callers on hold, so a separate license is normally needed.",
+  "section": "rights"
+ },
+ {
+  "q": "How much does a UK music on hold license cost?",
+  "a": "PRS for Music's 2026 rate starts at 184.55 pounds a year for up to five external lines, and PPL charges separately for recordings. Both are sold together as TheMusicLicence.",
+  "section": "rights"
+ },
+ {
+  "q": "Does an ASCAP license cover all hold music in the US?",
+  "a": "No. ASCAP, BMI, SESAC and GMR each cover only their own repertoire, and GMR states that licenses from the others do not cover its songs.",
+  "section": "rights"
+ },
+ {
+  "q": "Who wrote the Cisco hold music?",
+  "a": "Tim Carleton wrote \"Opus No. 1\" and fleshed it out in 1989; his childhood friend Darrick Deel brought it to Cisco in the late 1990s. NBC and This American Life credit them jointly.",
+  "section": "culture"
+ },
+ {
+  "q": "What was the Service Canada CERB hold song?",
+  "a": "\"Memento,\" a dreamy instrumental by Toronto musician Robert Michaels, licensed through SOCAN. CBC's As It Happens estimated it played tens of millions of times over eight months.",
+  "section": "culture"
+ },
+ {
+  "q": "Can my phone wait on hold for me?",
+  "a": "Some can. Google's Hold for Me arrived on Pixel phones in 2020 and Apple announced Hold Assist for iOS 26 in 2025.",
+  "section": "culture"
+ },
+ {
+  "q": "Do callers prefer a callback to waiting on hold?",
+  "a": "Not always. In one US bank study only 37 percent accepted a callback, even though holding felt three to six times worse per minute.",
+  "section": "culture"
+ }
+]

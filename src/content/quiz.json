@@ -1,0 +1,122 @@
+[
+ {
+  "q": "Why play anything on hold at all?",
+  "options": [
+   "To sell ads",
+   "To tell callers the line is still open",
+   "Because the law requires it",
+   "To test the line"
+  ],
+  "answer": 1,
+  "why": "Silence makes people think they've been cut off.",
+  "section": "basics"
+ },
+ {
+  "q": "When was Alfred Levy's hold-music patent filed?",
+  "options": [
+   "1931",
+   "March 26, 1962",
+   "April 12, 1966",
+   "1989"
+  ],
+  "answer": 1,
+  "why": "It was granted on April 12, 1966.",
+  "section": "history"
+ },
+ {
+  "q": "Where does the name Muzak come from?",
+  "options": [
+   "A founder's surname",
+   "\"Music\" plus Kodak",
+   "A Greek word",
+   "A radio call sign"
+  ],
+  "answer": 1,
+  "why": "The name dates to 1934.",
+  "section": "muzak"
+ },
+ {
+  "q": "What was Muzak's Stimulus Progression?",
+  "options": [
+   "A volume control",
+   "Timed blocks of music programmed across the workday",
+   "A hold-music patent",
+   "A royalty scheme"
+  ],
+  "answer": 1,
+  "why": "Muzak's programmers sequenced music to the workday.",
+  "section": "muzak"
+ },
+ {
+  "q": "Roughly what range of sound does a classic phone call carry?",
+  "options": [
+   "20 to 20,000 Hz",
+   "300 to 3,400 Hz",
+   "1,000 to 10,000 Hz",
+   "50 to 500 Hz"
+  ],
+  "answer": 1,
+  "why": "A slice of sound cut to fit the human voice.",
+  "section": "phone"
+ },
+ {
+  "q": "Who recorded \"Opus No. 1\"?",
+  "options": [
+   "A Muzak orchestra",
+   "Tim Carleton, with his friend Darrick Deel",
+   "Brian Eno",
+   "Cisco's engineers"
+  ],
+  "answer": 1,
+  "why": "Carleton was 16 when he recorded it on a four-track in 1989.",
+  "section": "opus"
+ },
+ {
+  "q": "How did Brian Eno describe what he heard that led to Music for Airports?",
+  "options": [
+   "\"Perfect\"",
+   "They were playing \"awful music\"",
+   "\"Too quiet\"",
+   "\"Muzak done right\""
+  ],
+  "answer": 1,
+  "why": "He wanted music that could \"accommodate many levels of listening attention.\"",
+  "section": "stores"
+ },
+ {
+  "q": "In the US and UK, what does playing recorded music to callers count as?",
+  "options": [
+   "Private use",
+   "A public performance",
+   "Fair use",
+   "Broadcasting"
+  ],
+  "answer": 1,
+  "why": "So the business usually needs a license. General information, not legal advice.",
+  "section": "rights"
+ },
+ {
+  "q": "Where did \"Opus No. 1\" turn up outside the phone line?",
+  "options": [
+   "An Olympic opening",
+   "This American Life and a Super Bowl ad",
+   "A Bond film",
+   "A video game"
+  ],
+  "answer": 1,
+  "why": "Smithsonian says it even appeared in a Super Bowl commercial.",
+  "section": "culture"
+ },
+ {
+  "q": "What do phones that \"wait on hold for you\" do?",
+  "options": [
+   "Mute the music",
+   "Sit through the queue for you",
+   "Hang up after a minute",
+   "Play your own music"
+  ],
+  "answer": 1,
+  "why": "Phones and AI assistants that wait on hold for you are already shipping.",
+  "section": "culture"
+ }
+]
