@@ -341,7 +341,7 @@ a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
   var ph = $("ph");
   if (ph) {
     var hold = $("ph-hold"), line = $("ph-line"), l1 = $("ph-l1"), l2 = $("ph-l2"), cv = $("phc"), g = cv.getContext("2d");
-    var ac = null, out = null, hp = null, lp = null, timers = [], t0 = 0, caller = 7, onLine = true, playing = false, tick = null;
+    var ac = null, out = null, hp = null, lp = null, bus = null, next = 0, timers = [], t0 = 0, caller = 7, onLine = true, playing = false, tick = null;
     var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var W = cv.width, H = cv.height;
     function fx(f) { return 24 + (Math.log10(f) - Math.log10(20)) / (Math.log10(20000) - Math.log10(20)) * (W - 48); }
@@ -372,14 +372,17 @@ a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
       var o = ac.createOscillator(), e = ac.createGain();
       o.type = type; o.frequency.value = freq;
       e.gain.setValueAtTime(0, t); e.gain.linearRampToValueAtTime(vol, t + .02); e.gain.exponentialRampToValueAtTime(.0008, t + d);
-      o.connect(e); e.connect(hp); o.start(t); o.stop(t + d + .05);
+      o.connect(e); e.connect(bus); o.start(t); o.stop(t + d + .05);
     }
     function loop() {
-      if (!playing) return;
-      var beat = 60 / BPM / 2, t = ac.currentTime + .05, base = 392;
-      MEL.forEach(function (st, k) { note(base * Math.pow(2, st / 12), t + k * beat, beat * 1.8, "triangle", .2); });
+      if (!playing || !bus) return;
+      var beat = 60 / BPM / 2, len = MEL.length * beat, base = 392;
+      if (next < ac.currentTime + .05) next = ac.currentTime + .05;
+      var t = next;
+      MEL.forEach(function (st, k) { note(base * Math.pow(2, st / 12), t + k * beat, beat * 1.1, "triangle", .18); });
       BASS.forEach(function (st, k) { note(98 * Math.pow(2, st / 12), t + k * beat * 4, beat * 4, "sine", .28); note(196 * Math.pow(2, (st + 4) / 12), t + k * beat * 4, beat * 4, "sine", .06); });
-      timers.push(setTimeout(loop, MEL.length * beat * 1000));
+      next = t + len;
+      timers.push(setTimeout(loop, Math.max(50, (next - ac.currentTime - .4) * 1000)));
     }
     function clock() {
       if (!playing) return;
@@ -402,10 +405,13 @@ a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
             hp.connect(lp); lp.connect(out); out.connect(ac.destination);
           }
           if (ac.state === "suspended") ac.resume();
+          if (bus) { try { bus.disconnect(); } catch (e) {} }
+          bus = ac.createGain(); bus.gain.value = 1; bus.connect(hp); next = 0;
           graph(); loop();
         } catch (e) {}
         t0 = performance.now(); caller = 7; clock(); band();
       } else {
+        if (bus) { var b = bus, now = ac.currentTime; b.gain.cancelScheduledValues(now); b.gain.setValueAtTime(b.gain.value, now); b.gain.linearRampToValueAtTime(0, now + .08); setTimeout(function () { try { b.disconnect(); } catch (e) {} }, 150); bus = null; }
         l1.textContent = "LINE 1"; l2.textContent = "Press hold"; band();
       }
     });
