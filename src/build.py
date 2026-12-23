@@ -281,6 +281,7 @@ for s in sections:
 lede_refs = set()
 lede_md = footnotes(re.sub(r"^#\s+.*\n", "", lede_md, count=1), lede_refs)
 lede_html = modules(mdhtml(lede_md))
+home_lede = lede_html.replace('href="#src-', 'href="/sources/#src-')  # the front page has no source list of its own
 if missing:
     msg = "unknown footnote keys: " + ", ".join(sorted(missing))
     if STRICT:
@@ -425,7 +426,7 @@ def hub():
 <p class="dek">Please continue to hold. Where hold music came from, from a 1960s patent to Muzak and the lobby, how it squeezes through a phone line, "Opus No. 1" and the tracks everyone knows by heart, what research says about waiting, "your call is important to us", who gets paid for it, and where it goes next.</p>{stats}
 <div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start reading</a><a href="/opus/">Opus No. 1</a><a href="/tracks/">Hold tracks</a></div></div>
 <div class="hero-v">{hero()}</div></div></section>
-<section class="lede col">{lede_html}</section>
+<section class="lede col">{home_lede}</section>
 <section class="back">{tracklist()}</section>
 {ph}
 </main>"""
