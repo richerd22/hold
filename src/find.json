@@ -1,0 +1,90 @@
+{
+ "name": "The Hold",
+ "titles": {
+  "basics": "Why businesses play hold music",
+  "culture": "Hold music memes, hits and what replaces it",
+  "history": "Who invented hold music: Levy's patent and the hold button",
+  "phone": "Why hold music sounds so bad on the phone",
+  "queue": "\"Your call is important to us\": queues, callbacks, wait times",
+  "rights": "Do you need a license for hold music?",
+  "stores": "Why shops, hotels and restaurants play music",
+  "waiting": "The psychology of waiting on hold",
+  "muzak": "Muzak and elevator music: who invented it",
+  "opus": "Opus No. 1: the Cisco hold music everyone knows"
+ },
+ "noticed": [
+  [
+   "It's that same song again",
+   "/opus/#what-is-the-cisco-hold-music-called"
+  ],
+  [
+   "It sounds like it's underwater",
+   "/phone/#why-does-hold-music-sound-worse-than-it-used-to"
+  ],
+  [
+   "My call is important to them",
+   "/queue/#why-does-your-call-is-important-to-us-annoy-people"
+  ],
+  [
+   "It went silent. Did they hang up?",
+   "/basics/#do-people-really-hang-up-if-they-hear-silence"
+  ],
+  [
+   "It's been 40 minutes",
+   "/waiting/#why-does-time-on-hold-feel-longer-than-it-is"
+  ],
+  [
+   "The elevator was playing something",
+   "/muzak/#why-is-it-called-elevator-music"
+  ],
+  [
+   "The store played slow music",
+   "/stores/#does-music-in-stores-make-people-spend-more"
+  ],
+  [
+   "I'm next in line, supposedly",
+   "/queue/#is-a-vague-message-like-we-will-be-right-with-you-ever-honest"
+  ],
+  [
+   "Can I make my phone wait for me?",
+   "/culture/#will-ai-wait-on-hold-for-you"
+  ],
+  [
+   "A teenager wrote this?",
+   "/opus/#who-wrote-opus-no-1-and-when"
+  ],
+  [
+   "Can we just play Spotify?",
+   "/stores/#can-a-shop-just-play-spotify"
+  ],
+  [
+   "The airport sounded like a dream",
+   "/stores/#why-did-brian-eno-make-music-for-airports"
+  ]
+ ],
+ "headings": {
+  "rights": {
+   "where-does-the-money-go": "Where do hold music license fees go?",
+   "how-does-it-work-in-canada-ireland-australia-and-new-zealand": "How do hold music licenses work in Canada, Ireland, Australia and New Zealand?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "muzak": [
+   {
+    "at": "why-is-it-called-elevator-music",
+    "name": "The Announcer",
+    "url": "https://announcer.cold.fyi/rights/#who-is-the-voice-in-elevators",
+    "text": "Who is the voice in elevators?"
+   }
+  ],
+  "queue": [
+   {
+    "at": "how-long-do-government-phone-lines-keep-people-waiting",
+    "name": "The Announcer",
+    "url": "https://announcer.cold.fyi/number/#who-invented-the-phone-menu",
+    "text": "Who invented the phone menu?"
+   }
+  ]
+ }
+}
